@@ -1,114 +1,20 @@
 <!doctype html>
+<!-- Template processed by html-webpack-plugin: <%= base %> is the deploy base path ("/" or "/<repo>/"). -->
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="theme-color" content="#101d20">
-    <meta name="description" content="Road trip journal and daily route.">
-    <title>Loading trip…</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.7.1/dist/maplibre-gl.css">
-    <link rel="stylesheet" href="assets/css/app.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="<%= site.themeColor %>">
+  <meta name="description" content="<%= site.description %>">
+  <link rel="icon" href="<%= base %>favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="<%= base %>icons/apple-touch-icon.png">
+  <link rel="manifest" href="<%= base %>manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title><%= site.name %></title>
 </head>
-<body class="is-loading">
-<header class="header">
-    <a href="#top" class="brand"><span class="brand-icon" id="brandIcon">✳</span> <span id="brandName">Drive From San Jose</span></a>
-    <nav class="topnav"><a href="#route">The route</a><a href="#itinerary">Day by day</a><a href="#essentials">Trip essentials</a>
-        <button class="printbtn" onclick="window.print()">Print guide ↗</button>
-    </nav>
-</header>
-<div id="appStatus" role="status" aria-live="polite">
-    <div class="loading-card">Loading trip…</div>
-</div>
-<main id="top">
-    <section class="hero"><img class="hero-photo" id="heroImage" alt="">
-        <div class="hero-inner">
-            <div class="eyebrow"><span id="heroEyebrow"></span> · <span id="heroDateRange"></span></div>
-            <h1 id="heroTitle"></h1>
-            <p id="heroSummary"></p><a href="#itinerary" class="hero-cta" id="heroCta"></a></div>
-        <div class="hero-credit" id="heroCredit"></div>
-    </section>
-    <div class="stats" id="stats"></div>
-    <section class="date-control wrap" aria-label="Customize trip dates">
-        <div class="date-control-inner">
-            <div>
-                <div class="eyebrow">Make it your journey</div>
-                <h2>Choose your departure date.</h2>
-                <p>The route stays the same. Daily dates, daylight and weather update for your selected dates. The date is saved only in this browser.</p></div>
-            <div class="date-control-actions"><label for="tripStartDate">Trip starts</label><input type="date" id="tripStartDate">
-                <button id="resetTripDate" type="button" class="pillbtn secondary-btn">Reset to planned date</button>
-                <button id="refreshWeather" type="button" class="pillbtn">↻ Refresh weather</button>
-                <small id="weatherGeneralStatus" role="status" aria-live="polite">Loading date-specific information…</small></div>
-        </div>
-        <p class="date-caution"><strong>Important:</strong> The sightseeing times, holiday notes and reservations were planned for <span id="plannedRange"></span>. Moving the dates does not automatically update opening hours, closure
-            notices, or booked tickets. Verify these again for your new dates.</p>
-    </section>
-    <section id="route" class="section">
-        <div class="wrap">
-            <div class="section-head">
-                <div class="eyebrow" id="routeEyebrow"></div>
-                <h2 id="routeTitle"></h2>
-                <p id="routeIntro"></p></div>
-            <div class="map-layout">
-                <div id="map" class="map-box" role="application" aria-label="Interactive overview map of the trip route and stops"></div>
-                <aside class="map-aside"><h3>Follow the route</h3>
-                    <p>Choose a day to focus the map on that leg, or show the complete trip.</p><label class="meta-label" for="mapSelect">Explore a day</label><select id="mapSelect">
-                        <option value="all">Entire route</option>
-                    </select>
-                    <div class="maplegend">
-                        <div><span class="dot blue"></span>Route overview line</div>
-                        <div><span class="dot"></span>Overnight destination</div>
-                        <div><span class="dot green"></span>Sightseeing / break stop</div>
-                    </div>
-                    <p class="route-note"><strong>Map note:</strong> Connecting lines are a geographic overview, <em>not</em> turn-by-turn road geometry. Use the daily driving-directions links for navigable roads. Actual travel times depend
-                        on traffic, weather and closures.</p><a class="cta" id="selectedDirections" href="https://www.google.com/maps" target="_blank" rel="noopener">Open driving directions ↗</a></aside>
-            </div>
-        </div>
-    </section>
-    <section id="itinerary" class="section" style="padding-top:24px">
-        <div class="wrap">
-            <div class="section-head">
-                <div class="eyebrow" id="itineraryEyebrow"></div>
-                <h2 id="itineraryTitle"></h2>
-                <p id="itineraryIntro"></p></div>
-            <div class="day-layout">
-                <nav class="side" id="dayNav" aria-label="Jump to day">
-                    <div class="side-label">Jump to a day</div>
-                </nav>
-                <div id="dayCards"></div>
-            </div>
-        </div>
-    </section>
-    <section id="essentials" class="prep">
-        <div class="wrap">
-            <div class="section-head">
-                <div class="eyebrow" id="essentialsEyebrow" style="color:#e9c39e"></div>
-                <h2 id="essentialsTitle"></h2>
-                <p id="essentialsIntro"></p></div>
-            <div class="prep-grid">
-                <div class="prep-panel"><h3>Trip checklist <span id="checkCount" style="font:500 12px 'DM Sans',sans-serif;color:#b7ccc0"></span></h3>
-                    <div class="checklist" id="checklist"></div>
-                    <p class="fine">Selections are saved in your browser on this device.</p></div>
-                <div class="prep-panel sources"><h3>Official links &amp; notes</h3>
-                    <div id="officialLinks"></div>
-                    <div id="tripNotes"></div>
-                    <p style="margin-top:17px"><strong>Weather:</strong> Daily forecasts (when within the forecast window) and historical 2019–2025 date-window averages use <a style="display:inline" href="https://open-meteo.com/"
-                                                                                                                                                                                target="_blank" rel="noopener">Open-Meteo ↗</a>. Historical
-                        wet-day frequency is <em>not</em> a prediction. Model output represents the named location, not necessarily a mountain trailhead. Unavailable data are explicitly labeled; offline fallback estimates are only for the
-                        originally planned month.</p>
-                    <p><strong>Daylight:</strong> Sunrise and sunset are calculated in the browser for each selected date and featured destination in its local time zone, including daylight saving changes. Allow a few minutes of
-                        astronomical approximation and do not equate sunset with park closing time.</p>
-                    <p><strong>Images:</strong> Day images are sourced at page load from Wikimedia Commons where available, with photographer/source links. Photos are illustrative; exact attractions may differ.</p></div>
-            </div>
-        </div>
-    </section>
-</main>
-<footer class="footer"><span id="footerText"></span> · <span id="footerBrand"></span> · <span id="footerDateRange"></span> · <a href="#top">Back to top ↑</a></footer>
-<a href="#top" class="back-top" aria-label="Back to top">↑ Top</a>
-<script src="https://unpkg.com/maplibre-gl@5.7.1/dist/maplibre-gl.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js"></script>
-<script type="module" src="assets/js/main.js"></script>
+<body>
+  <div id="root"></div>
+  <noscript>This app needs JavaScript to render the trip guides.</noscript>
 </body>
 </html>

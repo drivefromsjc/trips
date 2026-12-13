@@ -1,20 +1,34 @@
-# Trip files
+# Trip file schema
 
-`index.html?trip=<id>` loads `trips/<id>.yaml` and renders it. Add a trip by dropping a new YAML file here — no code changes.
+Each trip is one file: `public/trips/<id>.yaml`. It appears on the landing page automatically and is
+served at `/trips/<id>`. The file name is the trip id (letters, numbers, `-`, `_`).
 
-Examples: `index.html?trip=south-west` · `index.html?trip=monterey-weekend`
-(Serve the folder over http, e.g. `python3 -m http.server`; browsers block `fetch` from `file://`.)
+**Editor validation and autocomplete:** [trip.schema.yaml](trip.schema.yaml) is a JSON Schema for these files. Trip files
+already point at it with a first-line `# yaml-language-server: $schema=../../trip.schema.yaml` comment (VS Code with the
+YAML extension). In JetBrains IDEs, map the schema to `public/trips/*.yaml` under Settings → Languages & Frameworks →
+Schemas and DTDs → JSON Schema Mappings. Keep it in sync when you change `src/lib/tripSchema.js` or add a field.
 
-Ids may contain letters, numbers, `-` and `_`. With no `?trip=` the page opens `south-west`.
+Run `npm run validate` to check every trip. The same checks run in CI and in `npm run build`, so a broken
+file can't be deployed. In the browser, problems are listed on the trip page.
+
+Values are plain YAML. Dates (`2026-12-19`) don't need quotes. Text fields marked *markup* accept
+`*italic*`, `**bold**` and `[label](https://url)`; everything else is shown as plain text.
 
 ## Schema
 
 ```yaml
-id: my-trip                 # optional, defaults to the file name
+id: my-trip                 # optional; must equal the file name if given
 title: Page / tab title     # required
+draft: true                 # optional; hides the trip from the landing page (still reachable by URL)
+card:                       # optional landing-page card overrides (defaults come from hero/description)
+  title: Shorter card title
+  summary: One or two sentences
+  image: https://…          # defaults to hero.image.url, then photos.fallback
+  imageAlt: …
+  tags: [Family, National parks]
 description: Meta description
 themeColor: '#101d20'
-startDate: '2026-12-19'     # required, YYYY-MM-DD. Day N = startDate + N-1
+startDate: 2026-12-19       # required, YYYY-MM-DD. Day N = startDate + N-1
 brand: {name: Brand, icon: ✳}
 footer: Footer tagline
 hero:
@@ -36,7 +50,7 @@ checklist:                  # {date} is replaced by the date of `day` (1-based)
   - {text: 'Book tickets ({date})', day: 3}
   - {text: Download offline maps}
 links: [{label: …, url: …}]
-notes: ['Markdown-lite paragraph']   # optional extra notes in "Official links & notes"
+notes: ['Paragraph with *markup*']   # optional extra notes in "Official links & notes"
 legacyStorage: {start: oldKey, checklist: oldKey}   # optional: adopt localStorage keys from an older version
 
 places:                     # every name used in `route` / day `route` must exist here

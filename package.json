@@ -1,0 +1,41 @@
+{
+  "name": "drive-from-san-jose",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Road-trip guides rendered client-side from YAML. Hosted on GitHub Pages as an installable, offline-capable PWA.",
+  "scripts": {
+    "dev": "webpack serve --mode development",
+    "build": "webpack --mode production",
+    "preview": "node scripts/preview.mjs",
+    "validate": "node scripts/validate-trips.mjs",
+    "icons": "node scripts/generate-icons.mjs"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/playfair-display": "^5.3.1",
+    "js-yaml": "^5.6.0",
+    "maplibre-gl": "^6.22.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.19",
+    "@babel/preset-env": "^7.29.17",
+    "@babel/preset-react": "^7.29.17",
+    "babel-loader": "^10.1.1",
+    "copy-webpack-plugin": "^14.0.0",
+    "css-loader": "^7.1.5",
+    "html-webpack-plugin": "^5.6.8",
+    "mini-css-extract-plugin": "^2.10.2",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.2.1",
+    "workbox-webpack-plugin": "^7.4.1",
+    "workbox-window": "^7.4.1"
+  }
+}

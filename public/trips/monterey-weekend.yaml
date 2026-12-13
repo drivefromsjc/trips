@@ -1,0 +1,65 @@
+# yaml-language-server: $schema=../../trip.schema.yaml
+# Minimal example trip, served at /trips/monterey-weekend. Copy this file to start a new one (schema: TRIPS-SCHEMA.md).
+id: monterey-weekend
+title: Monterey Weekend — A 2-Day Coastal Escape
+description: A short coastal getaway from San Jose to Monterey and Big Sur.
+themeColor: '#12303a'
+startDate: '2027-03-06'
+brand: {name: Monterey Weekend, icon: ≈}
+footer: Made for the weekend
+draft: true
+hero:
+  eyebrow: A weekend getaway
+  headline: ['Two days on', '*the coast.*']
+  summary: Aquarium mornings, cypress-lined drives and cliffside views along Highway 1.
+  cta: See the weekend plan ↓
+map:
+  center: [-121.9, 36.9]
+  zoom: 7
+  overview: {origin: 'San Jose, CA', destination: 'San Jose, CA', waypoints: ['Monterey, CA', 'Big Sur, CA']}
+checklist:
+  - {text: 'Book Monterey Bay Aquarium tickets ({date})', day: 1}
+  - {text: Check Highway 1 closures near Big Sur}
+links:
+  - {label: Caltrans QuickMap, url: 'https://quickmap.dot.ca.gov/'}
+notes:
+  - '**Tip:** Highway 1 south of Carmel can close for slides — see [Caltrans QuickMap](https://quickmap.dot.ca.gov/).'
+places:
+  San Jose: {coords: [37.3387, -121.8863], kind: overnight}
+  Monterey: {coords: [36.6002, -121.8947], kind: overnight}
+  Monterey Bay Aquarium: {coords: [36.6183, -121.9018], kind: stop}
+  Carmel: {coords: [36.5552, -121.9233], kind: stop}
+  Bixby Bridge: {coords: [36.3715, -121.9018], kind: stop}
+days:
+  - title: San Jose to Monterey
+    region: Monterey Bay · Cannery Row
+    subtitle: Aquarium morning and a slow stroll along the waterfront.
+    from: San Jose
+    to: Monterey
+    distance: ~75 mi
+    drive: ~1.5 hr
+    image: Monterey Bay Aquarium
+    weather: {label: Monterey, place: Monterey, coords: [36.6002, -121.8947], tz: America/Los_Angeles, normals: {high: 62, low: 46}}
+    directions: {origin: San Jose, destination: Monterey, waypoints: [Monterey Bay Aquarium]}
+    route: [San Jose, Monterey Bay Aquarium, Monterey]
+    tip: Weekend parking near Cannery Row fills early; arrive before 9:30 AM.
+    stops:
+      - {time: 8:00 AM, title: Depart San Jose, desc: Take CA-17 and CA-1 south., tag: Drive, loc: San Jose}
+      - {time: 10:00 AM–1:00 PM, title: Monterey Bay Aquarium, desc: 'Kelp forest, jellies and the sea otter exhibit.', tag: Highlight, loc: Monterey Bay Aquarium}
+      - {time: 3:00 PM, title: Hotel check-in, desc: Settle in and walk Cannery Row., tag: Overnight, loc: Monterey}
+  - title: Big Sur and home
+    region: Highway 1 · 17-Mile Drive
+    subtitle: Cypress groves, cliffs and a famous bridge before heading home.
+    from: Monterey
+    to: San Jose
+    distance: ~140 mi
+    drive: ~3.5 hr with stops
+    image: Bixby Creek Bridge
+    weather: {label: Big Sur, place: Big Sur, coords: [36.27, -121.81], tz: America/Los_Angeles, normals: {high: 60, low: 44}}
+    directions: {origin: Monterey, destination: San Jose, waypoints: [Carmel, Bixby Bridge]}
+    route: [Monterey, Carmel, Bixby Bridge, San Jose]
+    tip: Cell coverage is patchy on Highway 1; download offline maps first.
+    stops:
+      - {time: 9:00 AM, title: Carmel-by-the-Sea, desc: Coffee and a walk to the beach., tag: Break, loc: Carmel}
+      - {time: 11:00 AM, title: Bixby Creek Bridge, desc: Pull out at the north viewpoint for photos., tag: Highlight, loc: Bixby Bridge}
+      - {time: 2:00 PM, title: Drive home, desc: Return via CA-1 and CA-17., tag: Overnight, loc: San Jose}

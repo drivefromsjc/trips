@@ -1,0 +1,321 @@
+# JSON Schema (draft-07, written in YAML) for trip files: public/trips/<id>.yaml
+#
+# Editor support
+#   VS Code (YAML extension) / any yaml-language-server editor: each trip file starts with
+#       # yaml-language-server: $schema=../../trip.schema.yaml
+#   JetBrains IDEs: Settings → Languages & Frameworks → Schemas and DTDs → JSON Schema Mappings →
+#       add this file, with the file pattern public/trips/*.yaml
+#
+# What this schema can't express (these are still checked by `npm run validate` / the build, see
+# src/lib/tripSchema.js): `id` must equal the file name; every name in `route` and in a day's `route` must exist
+# under `places`; `checklist[].day` must be within 1…number of days.
+#
+# It is slightly stricter than that runtime validator in three places where leaving a field out would show
+# "undefined" in the page: days[].from, days[].to and days[].weather.label.
+# Unknown keys are flagged on purpose, to catch typos (the runtime simply ignores them).
+$schema: http://json-schema.org/draft-07/schema#
+title: Trip guide file
+description: One road trip. The file name (without .yaml) is the trip id and the URL is /trips/<id>.
+type: object
+additionalProperties: false
+required: [title, startDate, places, days]
+
+properties:
+  id:
+    description: Optional. If present it must equal the file name.
+    type: string
+    pattern: '^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$'
+  title:
+    description: Page / browser-tab title. Also the landing-card title unless `card.title` is set.
+    type: string
+    minLength: 1
+  description:
+    description: Meta description, and the landing-card summary fallback.
+    type: string
+  themeColor:
+    description: Browser UI colour while this trip is open (hex).
+    type: string
+    pattern: '^#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{6})$'
+  startDate:
+    description: >-
+      Planned first day, YYYY-MM-DD (must be a real date). Day N is startDate + N-1. Visitors can pick another
+      start date; this one is the "planned" date that offline weather estimates and the reset button use.
+    $ref: '#/definitions/isoDate'
+  draft:
+    description: true hides the trip from the landing page (it stays reachable by URL).
+    type: boolean
+    default: false
+
+  card:
+    description: Landing-page card overrides. Anything omitted falls back to the hero / title / description.
+    type: object
+    additionalProperties: false
+    properties:
+      title: {type: string}
+      summary: {type: string, description: One or two sentences.}
+      image: {$ref: '#/definitions/url', description: 'Defaults to hero.image.url, then photos.fallback.'}
+      imageAlt: {type: string}
+      tags:
+        type: array
+        uniqueItems: true
+        items: {type: string, minLength: 1}
+
+  brand:
+    description: Per-trip branding. `name` appears in the trip footer; `icon` on the landing card when there is no image.
+    type: object
+    additionalProperties: false
+    properties:
+      name: {type: string}
+      icon: {type: string, description: A short glyph or emoji.}
+  footer:
+    description: Footer tagline, shown before the brand name and dates.
+    type: string
+
+  hero:
+    type: object
+    additionalProperties: false
+    properties:
+      eyebrow: {type: string, description: Small line above the headline; the date range is appended.}
+      headline:
+        description: Headline lines (each on its own line). Supports *emphasis*, **bold** and [links](https://…).
+        type: array
+        minItems: 1
+        items: {type: string}
+      summary: {type: string}
+      cta: {type: string, description: Label for the scroll-to-itinerary button.}
+      image:
+        type: object
+        additionalProperties: false
+        required: [url]
+        properties:
+          url: {$ref: '#/definitions/url'}
+          alt: {type: string}
+          credit: {type: string, description: Shown in the hero corner.}
+
+  stats:
+    description: Headline numbers under the hero. Defaults to the day count and number of overnight stops. The landing card shows the first four.
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [value, label]
+      properties:
+        value:
+          description: Shown large. A string keeps formatting such as "3,000+".
+          anyOf: [{type: string}, {type: number}]
+        label: {type: string}
+
+  sections:
+    description: Override the default heading text of a page section.
+    type: object
+    additionalProperties: false
+    properties:
+      route: {$ref: '#/definitions/sectionText'}
+      itinerary: {$ref: '#/definitions/sectionText'}
+      essentials: {$ref: '#/definitions/sectionText'}
+
+  photos:
+    type: object
+    additionalProperties: false
+    properties:
+      fallback: {$ref: '#/definitions/url', description: Used for day photos when Wikimedia Commons has no match.}
+      fallbackCredit: {type: string}
+
+  map:
+    type: object
+    additionalProperties: false
+    properties:
+      center: {$ref: '#/definitions/lngLat', description: 'Initial map centre as [longitude, latitude].'}
+      zoom: {type: number, minimum: 0, maximum: 22}
+      style: {$ref: '#/definitions/url', description: MapLibre style URL. Defaults to OpenFreeMap "liberty".}
+      overview: {$ref: '#/definitions/directions', description: Google Maps link for the whole trip.}
+
+  checklist:
+    description: Pre-trip checklist. Use {date} in `text` to insert the date of `day`.
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [text]
+      properties:
+        text: {type: string, minLength: 1, examples: ['Book tickets ({date})']}
+        day:
+          description: 1-based day number whose date replaces {date}.
+          type: integer
+          minimum: 1
+
+  links:
+    description: Official links shown under "Official links & notes".
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [label, url]
+      properties:
+        label: {type: string, minLength: 1}
+        url: {$ref: '#/definitions/url'}
+
+  notes:
+    description: Extra paragraphs under "Official links & notes". Support *emphasis*, **bold** and [links](https://…).
+    type: array
+    items: {type: string}
+
+  legacyStorage:
+    description: Older localStorage keys to adopt on first load, so saved choices survive a rename.
+    type: object
+    additionalProperties: false
+    properties:
+      start: {type: string}
+      checklist: {type: string}
+
+  places:
+    description: >-
+      Every place used on the map, keyed by name. Names in `route` and in each day's `route` must exist here.
+    type: object
+    minProperties: 1
+    additionalProperties: {$ref: '#/definitions/place'}
+
+  route:
+    description: Ordered place names for the whole-trip line. Defaults to every day's route joined.
+    type: array
+    items: {type: string, minLength: 1}
+
+  days:
+    description: One entry per day, in order.
+    type: array
+    minItems: 1
+    items: {$ref: '#/definitions/day'}
+
+definitions:
+  isoDate:
+    type: string
+    pattern: '^\d{4}-\d{2}-\d{2}$'
+    examples: ['2026-12-19']
+
+  url:
+    type: string
+    pattern: '^https?://\S+$'
+
+  latLng:
+    description: '[latitude, longitude] in decimal degrees.'
+    type: array
+    minItems: 2
+    maxItems: 2
+    items:
+      - {type: number, minimum: -90, maximum: 90}
+      - {type: number, minimum: -180, maximum: 180}
+    additionalItems: false
+
+  lngLat:
+    description: '[longitude, latitude] in decimal degrees (MapLibre order).'
+    type: array
+    minItems: 2
+    maxItems: 2
+    items:
+      - {type: number, minimum: -180, maximum: 180}
+      - {type: number, minimum: -90, maximum: 90}
+    additionalItems: false
+
+  sectionText:
+    type: object
+    additionalProperties: false
+    properties:
+      eyebrow: {type: string}
+      title: {type: string}
+      intro: {type: string}
+
+  directions:
+    description: Google Maps driving link, built from origin/destination/waypoints, or given directly as `url`.
+    type: object
+    additionalProperties: false
+    properties:
+      url: {$ref: '#/definitions/url'}
+      origin: {type: string, minLength: 1}
+      destination: {type: string, minLength: 1}
+      waypoints:
+        type: array
+        items: {type: string, minLength: 1}
+    anyOf:
+      - required: [url]
+      - required: [origin, destination]
+
+  place:
+    type: object
+    additionalProperties: false
+    required: [coords]
+    properties:
+      coords: {$ref: '#/definitions/latLng'}
+      kind:
+        description: >-
+          overnight = large pin (where you sleep); stop = small pin (default); via = only bends the line,
+          no pin on the whole-trip map.
+        enum: [overnight, stop, via]
+        default: stop
+
+  stop:
+    type: object
+    additionalProperties: false
+    required: [time, title]
+    properties:
+      time: {type: string, minLength: 1, examples: ['9:00 AM', '10:30 AM–12:00 PM']}
+      title: {type: string, minLength: 1}
+      desc: {type: string}
+      tag:
+        description: Short label. `Highlight` and `Reservation` are emphasised in the timeline.
+        anyOf:
+          - enum: [Drive, Break, Food, Highlight, Reservation, Optional, Stop, Walk, Scenic, Overnight, Explore, History, Destination, Must See]
+          - type: string
+      loc:
+        description: Free-form location note (kept in the data; not currently displayed).
+        type: string
+
+  weather:
+    description: Where to look up sunrise/sunset and weather for the day (often the day's main sight, not the hotel).
+    type: object
+    additionalProperties: false
+    required: [label, coords, tz]
+    properties:
+      label: {type: string, minLength: 1, description: Shown next to the °C values.}
+      place: {type: string, description: Free-form note (not displayed).}
+      coords: {$ref: '#/definitions/latLng'}
+      tz:
+        description: IANA time zone of that location. Sunrise/sunset are shown in it.
+        type: string
+        minLength: 1
+        examples: [America/Los_Angeles, America/Phoenix, America/Denver]
+      normals:
+        description: Typical high/low in °F, shown offline while the chosen dates are in the planned month.
+        type: object
+        additionalProperties: false
+        required: [high, low]
+        properties:
+          high: {type: number}
+          low: {type: number}
+
+  day:
+    type: object
+    additionalProperties: false
+    required: [title, from, to, weather]
+    properties:
+      title: {type: string, minLength: 1}
+      region: {type: string, description: Small caps line under the title.}
+      subtitle: {type: string}
+      from: {type: string, minLength: 1, description: Where the day starts.}
+      to: {type: string, minLength: 1, description: Where you sleep.}
+      distance: {type: string, examples: ['~260 mi']}
+      drive: {type: string, examples: [5–6 hr including stops]}
+      image:
+        description: Search phrase for the day photo on Wikimedia Commons.
+        type: string
+      imageFallback: {$ref: '#/definitions/url', description: Used if Commons has no match.}
+      weather: {$ref: '#/definitions/weather'}
+      directions: {$ref: '#/definitions/directions'}
+      route:
+        description: Ordered place names drawn on the map for this day. Defaults to [from, to].
+        type: array
+        minItems: 1
+        items: {type: string, minLength: 1}
+      tip: {type: string, description: Shown in the "Travel note" box.}
+      stops:
+        type: array
+        items: {$ref: '#/definitions/stop'}

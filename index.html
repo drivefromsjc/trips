@@ -1,0 +1,20 @@
+<!doctype html>
+<!-- Template processed by html-webpack-plugin: <%= base %> is the deploy base path ("/" or "/<repo>/"). -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="<%= site.themeColor %>">
+  <meta name="description" content="<%= site.description %>">
+  <link rel="icon" href="<%= base %>favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="<%= base %>icons/apple-touch-icon.png">
+  <link rel="manifest" href="<%= base %>manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title><%= site.name %></title>
+</head>
+<body>
+  <div id="root"></div>
+  <noscript>This app needs JavaScript to render the trip guides.</noscript>
+</body>
+</html>

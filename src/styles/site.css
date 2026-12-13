@@ -1,0 +1,54 @@
+/* React app additions on top of app.css (the original design system). */
+
+/* Accessibility */
+.skip-link{position:absolute;left:-999px;top:8px;z-index:2000;background:var(--deep);color:#fff;padding:8px 14px;border-radius:8px}
+.skip-link:focus{left:12px}
+
+/* Shared states */
+.spinner{display:inline-block;width:16px;height:16px;margin-right:10px;vertical-align:-3px;border:2px solid #d9d2c6;border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.spinner{animation:none}html{scroll-behavior:auto}}
+.empty-note{color:var(--muted);text-align:center;padding:40px 0}
+.offline-banner{background:#fff1dc;color:#7a4a22;text-align:center;font-size:12px;font-weight:700;padding:8px 16px;border-bottom:1px solid #edd5b4}
+.pwa-toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:1100;display:flex;gap:10px;align-items:center;background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:100px;padding:8px 8px 8px 18px;font-size:13px;max-width:calc(100% - 32px)}
+.pwa-toast .pillbtn{padding:8px 14px}
+
+/* Lists rendered as semantic <ol> keep the original look */
+ol.stops{list-style:none;margin:0 0 0 10px}
+.check-count{font:500 12px 'DM Sans',sans-serif;color:#b7ccc0}
+
+/* Map */
+.map-box{position:relative}
+.map-canvas{width:100%;height:100%}
+.map-placeholder{display:grid;place-items:center;height:100%;color:var(--muted);font-size:13px}
+
+/* Landing */
+.hero--landing{min-height:520px;background:radial-gradient(ellipse at 78% 40%,#c48a62 0,#8a6a52 28%,#2a4a48 62%,#122b2c 92%)}
+.hero--landing:after{background:linear-gradient(90deg,rgba(11,32,34,.7),rgba(12,33,36,.25) 60%,transparent)}
+.landing-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.landing-head .section-head{margin-bottom:0}
+.filter-tabs{display:inline-flex;gap:4px;padding:4px;background:#ece7de;border-radius:100px}
+.filter-tabs button{border:0;background:transparent;padding:8px 16px;border-radius:100px;font-size:12px;font-weight:700;color:#4a6263}
+.filter-tabs button.active{background:var(--deep);color:#fff}
+.trip-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px}
+.trip-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.trip-card:hover{transform:translateY(-3px);box-shadow:0 22px 50px rgba(23,47,47,.12)}
+.trip-card-link{display:flex;flex-direction:column;height:100%}
+.trip-card-media{position:relative;height:200px;background:linear-gradient(120deg,#4f736a,#a88d75);display:grid;place-items:center}
+.trip-card-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.trip-card-icon{font-size:54px;color:#fff8ec;opacity:.85}
+.trip-badge{position:absolute;top:14px;left:14px;font-size:10px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:5px 10px;border-radius:100px;background:#fffefa;color:var(--ink)}
+.trip-badge.soon{background:#f4e9d8;color:#7a4a2e}.trip-badge.now{background:var(--sage);color:#fff}.trip-badge.past{background:#e4e4df;color:#647478}
+.trip-card-body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.trip-card-body .eyebrow{color:var(--accent);font-size:10px}
+.trip-card-body h3{font:600 26px/1.2 'Playfair Display',Georgia,serif;margin:0}
+.trip-card-body p{color:var(--muted);font-size:13px;margin:0}
+.trip-card-stats,.trip-tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.trip-card-stats li{font-size:11px;color:var(--muted);background:#f4f1e8;border-radius:8px;padding:4px 9px}
+.trip-card-stats b{color:var(--ink)}
+.trip-tags li{font-size:10px;font-weight:700;color:#678072;border:1px solid #d1dfd4;border-radius:100px;padding:2px 9px}
+.trip-card-cta{margin-top:auto;padding-top:6px;font-size:12px;font-weight:700;color:var(--accent-dark)}
+.trip-card-link:hover .trip-card-cta{text-decoration:underline}
+
+@media(max-width:630px){.hero--landing{min-height:440px}.trip-grid{grid-template-columns:1fr}.landing-head{align-items:flex-start}}
+@media print{.pwa-toast,.offline-banner,.skip-link{display:none!important}}

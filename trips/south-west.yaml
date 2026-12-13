@@ -1,0 +1,486 @@
+# Trip definition — loaded by index.html?trip=south-west
+# Copy this file to trips/<your-trip-id>.yaml to create a new trip.
+# See trips/README.md for the full schema.
+id: south-west
+title: Southwest, Slowly — A 12-Day Road Trip
+description: Southwest road trip journal and detailed 12-day route, December 19–30 2026.
+themeColor: '#101d20'
+startDate: '2026-12-19'
+brand: { name: 'Southwest, Slowly', icon: ✳ }
+footer: Made for the journey
+hero:
+  eyebrow: A family road trip
+  headline: [ The long way, '*through* the Southwest.' ]
+  summary: Twelve days of desert roads, ancient forests, soaring rock formations, underground worlds and places worth slowing down for.
+  cta: Explore the 12-day journey ↓
+  image: { url: 'https://www.nps.gov/whsa/planyourvisit/images/WHSA_dunefield.jpg?autorotate=false&maxwidth=1200', alt: American Southwest desert landscape, credit: 'Photo: National Park Service · White Sands National Park' }
+stats:
+  - { value: '12', label: Days exploring }
+  - { value: '11', label: Overnight stops }
+  - { value: '4', label: States visited }
+  - { value: '3,000+', label: Approximate miles }
+sections:
+  route: { eyebrow: 01 / The big picture, title: A loop through desert country., intro: 'Follow the journey from San Jose through Arizona, New Mexico and West Texas, then back home across the California desert. Tap the map markers to explore each stop.' }
+  itinerary: { eyebrow: 02 / Daily journal, title: Every day has a story., intro: 'Timed stops, places to see, date-specific sunrise and sunset, live forecasts when available, historical climate when not, and practical notes.' }
+  essentials: { eyebrow: 03 / Before you go, title: A little planning goes a long way., intro: 'Save the bookings, check the winter conditions, and keep enough flexibility for the roads between the highlights.' }
+photos: { fallback: 'https://www.nps.gov/whsa/planyourvisit/images/WHSA_dunefield.jpg?autorotate=false&maxwidth=1200', fallbackCredit: Illustrative landscape · National Park Service }
+map:
+  center: [ -112, 35 ]
+  zoom: 4
+  style: https://tiles.openfreemap.org/styles/liberty
+  overview:
+    origin: San Jose, CA
+    destination: San Jose, CA
+    waypoints: [ 'Phoenix, AZ', 'El Paso, TX', 'Albuquerque, NM', 'Winslow, AZ' ]
+checklist:
+  - { text: 'Reserve Desert Botanical Garden admission ({date})', day: 3 }
+  - { text: 'Reserve the Titan Missile Museum 10 AM tour ({date})', day: 4 }
+  - { text: 'Check Chiricahua snow/ice and road advisories ({date})', day: 5 }
+  - { text: 'Check White Sands missile-testing and road closures ({date})', day: 6 }
+  - { text: 'Pack all Christmas meals, water and layers ({date})', day: 7 }
+  - { text: 'Book Carlsbad Caverns morning timed entry ({date})', day: 8 }
+  - { text: 'Confirm optional Albuquerque Sunday museum hours ({date})', day: 9 }
+  - { text: 'Check Petrified Forest park-road hours ({date})', day: 10 }
+  - { text: 'Verify Meteor Crater and diner hours ({date})', day: 11 }
+  - { text: Download offline maps and check winter road conditions }
+links:
+  - { label: Arizona traffic & roads, url: 'https://az511.gov/' }
+  - { label: New Mexico roads, url: 'https://nmroads.com/' }
+  - { label: California QuickMap, url: 'https://quickmap.dot.ca.gov/' }
+  - { label: White Sands closure notices, url: 'https://www.nps.gov/whsa/planyourvisit/park-closures.htm' }
+  - { label: Petrified Forest hours, url: 'https://www.nps.gov/pefo/planyourvisit/hours.htm' }
+  - { label: Carlsbad Caverns timed entry, url: 'https://www.recreation.gov/ticket/234637/ticket/10086811' }
+  - { label: Titan Missile Museum reservations, url: 'https://titanmissilemuseum.org/' }
+legacyStorage: { start: southwest-trip-start-v2, checklist: southwest-2026-checklist }
+places:
+  San Jose:
+    coords: [ 37.3387, -121.8863 ]
+    kind: overnight
+  Santa Nella:
+    coords: [ 37.099, -121.016 ]
+    kind: via
+  Bakersfield:
+    coords: [ 35.3733, -119.0187 ]
+    kind: overnight
+  Barstow:
+    coords: [ 34.8958, -117.0173 ]
+    kind: stop
+  Needles:
+    coords: [ 34.8481, -114.6141 ]
+    kind: stop
+  Quartzsite:
+    coords: [ 33.6639, -114.2299 ]
+    kind: stop
+  Phoenix:
+    coords: [ 33.4484, -112.074 ]
+    kind: overnight
+  Desert Botanical Garden:
+    coords: [ 33.4606, -111.9446 ]
+    kind: stop
+  Hole-in-the-Rock:
+    coords: [ 33.4581, -111.944 ]
+    kind: stop
+  Scottsdale:
+    coords: [ 33.4942, -111.9261 ]
+    kind: stop
+  Tucson:
+    coords: [ 32.2226, -110.9747 ]
+    kind: overnight
+  Titan Missile Museum:
+    coords: [ 31.9025, -110.999 ]
+    kind: stop
+  Saguaro West:
+    coords: [ 32.254, -111.198 ]
+    kind: stop
+  Willcox:
+    coords: [ 32.2529, -109.832 ]
+    kind: overnight
+  Chiricahua:
+    coords: [ 32.0044, -109.3575 ]
+    kind: stop
+  Deming:
+    coords: [ 32.2687, -107.7586 ]
+    kind: overnight
+  White Sands:
+    coords: [ 32.7791, -106.171 ]
+    kind: stop
+  El Paso:
+    coords: [ 31.7619, -106.485 ]
+    kind: overnight
+  Guadalupe Mountains:
+    coords: [ 31.8946, -104.822 ]
+    kind: stop
+  Whites City:
+    coords: [ 32.1755, -104.383 ]
+    kind: overnight
+  Carlsbad Caverns:
+    coords: [ 32.1479, -104.5567 ]
+    kind: stop
+  Roswell:
+    coords: [ 33.3943, -104.523 ]
+    kind: stop
+  Albuquerque:
+    coords: [ 35.0844, -106.6504 ]
+    kind: stop
+  Gallup:
+    coords: [ 35.5281, -108.7426 ]
+    kind: overnight
+  Petrified Forest North:
+    coords: [ 35.078, -109.786 ]
+    kind: stop
+  Petrified Forest South:
+    coords: [ 34.816, -109.865 ]
+    kind: stop
+  Holbrook:
+    coords: [ 34.9022, -110.163 ]
+    kind: stop
+  Winslow:
+    coords: [ 35.0242, -110.6974 ]
+    kind: overnight
+  Meteor Crater:
+    coords: [ 35.0277, -111.022 ]
+    kind: stop
+  Kingman:
+    coords: [ 35.1894, -114.053 ]
+    kind: stop
+  Mojave:
+    coords: [ 35.0525, -118.1739 ]
+    kind: overnight
+  Vaughn:
+    coords: [ 34.601, -105.208 ]
+    kind: overnight
+route: [ San Jose, Santa Nella, Bakersfield, Barstow, Needles, Quartzsite, Phoenix, Desert Botanical Garden, Hole-in-the-Rock, Scottsdale, Tucson, Titan Missile Museum, Saguaro West, Tucson, Willcox, Chiricahua, Willcox, Deming, White Sands, El Paso, Guadalupe Mountains, Whites City, Carlsbad Caverns, Roswell, Vaughn, Albuquerque, Gallup, Petrified Forest North, Petrified Forest South, Holbrook, Winslow, Meteor Crater, Kingman, Needles, Barstow, Mojave, Bakersfield, Santa Nella, San Jose ]
+days:
+  - title: San Jose to Bakersfield
+    region: California · The journey begins
+    subtitle: A relaxed first leg through the Central Valley.
+    from: San Jose
+    to: Bakersfield
+    distance: ~260 mi
+    drive: 5–6 hr including stops
+    image: Bakersfield California landscape
+    weather:
+      label: Bakersfield
+      place: Bakersfield area
+      coords: [ 35.3733, -119.0187 ]
+      tz: America/Los_Angeles
+      normals: { high: 58, low: 39 }
+    directions:
+      origin: San Jose
+      destination: Bakersfield
+      waypoints: [ Santa Nella California ]
+    route: [ San Jose, Santa Nella, Bakersfield ]
+    tip: Check Pacheco Pass traffic before leaving San Jose. Stock snacks for tomorrow’s desert drive.
+    stops:
+      - { time: '12:00 PM', title: Depart San Jose, desc: Start after lunch; choose your freeway approach based on live traffic., tag: Drive, loc: Depart San Jose }
+      - { time: '1:45–2:05 PM', title: Los Banos / Santa Nella break, desc: 'Coffee, fuel, restrooms and a quick stretch.', tag: Break, loc: 'Santa Nella, California' }
+      - { time: '2:05–5:45 PM', title: Continue to Bakersfield, desc: Allow extra time for Bay Area traffic and Pacheco Pass., tag: Drive, loc: Continue to Bakersfield }
+      - { time: '5:45–6:30 PM', title: Hotel check-in and dinner, desc: Rest early ahead of the longest eastbound travel day., tag: Overnight, loc: Hotel check-in and dinner }
+  - title: Bakersfield to Phoenix
+    region: Route 66 · California desert to Arizona
+    subtitle: Coffee stops, wide desert horizons and a new time zone.
+    from: Bakersfield
+    to: Phoenix
+    distance: ~550–600 mi
+    drive: 9–11 hr with stops + time-zone shift
+    image: Arizona Sonoran Desert mountains sunset
+    weather:
+      label: Phoenix
+      place: Phoenix
+      coords: [ 33.4484, -112.074 ]
+      tz: America/Phoenix
+      normals: { high: 66, low: 45 }
+    directions:
+      origin: Bakersfield
+      destination: Phoenix
+      waypoints: [ Barstow California, Needles California, Quartzsite Arizona ]
+    route: [ Bakersfield, Barstow, Needles, Quartzsite, Phoenix ]
+    tip: Arizona is one hour ahead of California in December. All times after Needles are MST; this is a demanding travel day.
+    stops:
+      - { time: '7:00 AM PST', title: Leave Bakersfield, desc: Depart promptly with a full tank., tag: Drive, loc: Leave Bakersfield }
+      - { time: '9:15–9:45 AM PST', title: Barstow · breakfast and fuel, desc: 'Coffee, breakfast snacks and a quick look at Route 66 if convenient.', tag: Break, loc: Barstow California }
+      - { time: '11:45 AM–12:30 PM PST', title: Needles · early lunch, desc: 'Lunch, restrooms and water before entering Arizona.', tag: Food, loc: Needles California }
+      - { time: '~3:30–4:00 PM MST', title: Quartzsite · optional stop, desc: Refuel and stretch if needed; exact timing depends on traffic and crossing the time zone., tag: Optional, loc: Quartzsite Arizona }
+      - { time: '~6:30–7:30 PM MST', title: Arrive in Phoenix, desc: 'Check in, have dinner and prepare for an early garden visit.', tag: Overnight, loc: Arrive in Phoenix }
+  - title: Phoenix, Scottsdale & Tucson
+    region: Botanical gardens · Sandstone · Old Town
+    subtitle: Sonoran gardens, Hole-in-the-Rock and a relaxed Old Town lunch.
+    from: Phoenix
+    to: Tucson
+    distance: ~170 mi + local
+    drive: ~3 hr
+    image: Saguaro cactus Phoenix desert botanical garden
+    weather:
+      label: Tucson
+      place: Tucson
+      coords: [ 32.2226, -110.9747 ]
+      tz: America/Phoenix
+      normals: { high: 66, low: 40 }
+    directions:
+      origin: Phoenix
+      destination: Tucson
+      waypoints: [ Desert Botanical Garden Phoenix, Hole in the Rock Phoenix, Old Town Scottsdale ]
+    route: [ Phoenix, Desert Botanical Garden, Hole-in-the-Rock, Scottsdale, Tucson ]
+    tip: Visit Hole-in-the-Rock immediately after the botanical garden—it is nearby and avoids backtracking.
+    stops:
+      - { time: '8:30–10:45 AM', title: Desert Botanical Garden, desc: 'Explore Sonoran cactus collections, towering saguaros, wildlife exhibits and scenic photography.', tag: Highlight, loc: Desert Botanical Garden Phoenix }
+      - { time: '11:00–11:35 AM', title: Hole-in-the-Rock · Papago Park, desc: Easy ~0.2 mi round trip to a natural sandstone window with panoramic views., tag: Highlight, loc: Hole in the Rock Phoenix }
+      - { time: '12:00–2:00 PM', title: Old Town Scottsdale, desc: 'Lunch, Western-themed streets, public art, shops and galleries.', tag: Food, loc: Old Town Scottsdale }
+      - { time: '2:00–4:30 PM', title: Drive to Tucson, desc: Allow for Phoenix-area traffic; check into the hotel before dinner., tag: Drive, loc: Drive to Tucson }
+  - title: Titan Missile Museum & Saguaro West
+    region: Cold War history · Sonoran cactus country
+    subtitle: An underground missile silo followed by golden-hour desert scenery.
+    from: Tucson
+    to: Willcox
+    distance: ~190 mi + local
+    drive: ~4 hr
+    image: Saguaro National Park Tucson cactus mountains
+    weather:
+      label: Willcox
+      place: Willcox
+      coords: [ 32.2529, -109.832 ]
+      tz: America/Phoenix
+      normals: { high: 60, low: 28 }
+    directions:
+      origin: Tucson
+      destination: Willcox
+      waypoints: [ Titan Missile Museum Arizona, Saguaro National Park West ]
+    route: [ Tucson, Titan Missile Museum, Saguaro West, Tucson, Willcox ]
+    tip: Book the 10:00 AM underground tour in advance. Bajada Scenic Loop is unpaved and open dawn to dusk.
+    stops:
+      - { time: '9:00 AM', title: Depart Tucson, desc: Leave time to check in before the underground tour., tag: Drive, loc: Depart Tucson }
+      - { time: '9:40–11:15 AM', title: Titan Missile Museum, desc: '10:00 AM reserved tour: control room, missile silo and surface exhibits.', tag: Reservation, loc: Titan Missile Museum Sahuarita }
+      - { time: '11:15 AM–12:15 PM', title: Drive to Saguaro West, desc: Travel to the Red Hills Visitor Center; carry a packed lunch., tag: Drive, loc: Drive to Saguaro West }
+      - { time: '12:15–12:45 PM', title: Red Hills Visitor Center + picnic, desc: 'Orientation, water, restrooms and desert vistas.', tag: Food, loc: Red Hills Visitor Center }
+      - { time: '12:45–1:15 PM', title: Desert Discovery Trail, desc: 'Paved, family-friendly ~0.5 mi interpretive cactus walk.', tag: Walk, loc: Desert Discovery Trail Saguaro }
+      - { time: '1:15–2:00 PM', title: Bajada Scenic Loop, desc: Six-mile graded dirt-road loop with safe pullouts and cactus views., tag: Scenic, loc: Bajada Loop Drive }
+      - { time: '2:00–2:45 PM', title: Signal Hill Petroglyphs, desc: Short rocky walk to Indigenous petroglyph viewing areas; do not touch rock art., tag: Highlight, loc: Signal Hill Petroglyphs }
+      - { time: '2:45–3:30 PM', title: Desert photography, desc: Optional designated viewpoints; depart before low light., tag: Optional, loc: Desert photography }
+      - { time: '3:30–5:30 PM', title: Drive to Willcox, desc: Head east on I-10 and settle in for dinner., tag: Overnight, loc: Drive to Willcox }
+  - title: Chiricahua National Monument
+    region: Sky island · Hoodoos · Canyon trails
+    subtitle: Explore extraordinary rock spires and hidden passageways.
+    from: Willcox
+    to: Deming
+    distance: ~210 mi + park road
+    drive: ~4 hr
+    image: Chiricahua National Monument rock formations
+    weather:
+      label: Chiricahua
+      place: Chiricahua National Monument
+      coords: [ 32.254, -109.049 ]
+      tz: America/Phoenix
+      normals: { high: 56, low: 31 }
+    directions:
+      origin: Willcox
+      destination: Deming
+      waypoints: [ Chiricahua National Monument ]
+    route: [ Willcox, Chiricahua, Willcox, Deming ]
+    tip: Expect colder temperatures and possible ice at higher elevation. Skip Echo Canyon if conditions are unsafe.
+    stops:
+      - { time: '7:45–9:00 AM', title: Willcox to Chiricahua, desc: Drive toward the monument with fuel and picnic food already packed., tag: Drive, loc: Willcox to Chiricahua }
+      - { time: '9:00–9:45 AM', title: Bonita Canyon Scenic Drive, desc: Eight-mile paved mountain drive and photo pullouts., tag: Scenic, loc: Bonita Canyon Scenic Drive }
+      - { time: '9:45–10:30 AM', title: Massai Point Nature Trail, desc: '~0.5-mile loop with huge views, uneven terrain and steps.', tag: Highlight, loc: Massai Point }
+      - { time: '10:45 AM–12:15 PM', title: Echo Canyon → Grotto, desc: Walk a shorter ~1.2-mi out-and-back instead of the full 3.3-mi loop., tag: Highlight, loc: Echo Canyon Trailhead Chiricahua }
+      - { time: '12:15–12:45 PM', title: Picnic lunch, desc: Find an approved picnic stop., tag: Food, loc: Picnic lunch }
+      - { time: '12:45–1:15 PM', title: Bonita Creek Loop, desc: Accessible short nature walk; birdwatching and riparian vegetation., tag: Walk, loc: Bonita Creek Chiricahua }
+      - { time: '1:15–2:00 PM', title: Visitor center & last viewpoints, desc: Optional final stop; do not overextend the day., tag: Optional, loc: Visitor center & last viewpoints }
+      - { time: '2:00–4:30 PM', title: Drive to Deming, desc: Arrive in time for an early dinner., tag: Overnight, loc: Drive to Deming }
+  - title: White Sands National Park
+    region: New Mexico · White gypsum dunes
+    subtitle: One of the trip’s most memorable landscapes—walk, photograph, and sled the dunes.
+    from: Deming
+    to: El Paso
+    distance: ~220 mi + park road
+    drive: ~4–5 hr
+    image: White Sands National Park gypsum dunes
+    weather:
+      label: White Sands
+      place: White Sands National Park
+      coords: [ 32.7791, -106.171 ]
+      tz: America/Denver
+      normals: { high: 57, low: 21 }
+    directions:
+      origin: Deming
+      destination: El Paso
+      waypoints: [ White Sands National Park ]
+    route: [ Deming, White Sands, El Paso ]
+    tip: Missile-range activity can close the park or portions of the drive. Respect any posted no-stopping corridor and check the NPS alerts page.
+    stops:
+      - { time: '7:15–10:00 AM', title: Deming → White Sands, desc: Morning drive to the park; exact route depends on conditions., tag: Drive, loc: Deming → White Sands }
+      - { time: '10:00–10:30 AM', title: White Sands Visitor Center, desc: 'Orientation, restroom stop and sled procurement.', tag: Stop, loc: White Sands National Park Visitor Center }
+      - { time: '10:30–11:00 AM', title: Playa Trail, desc: Easy ~0.5-mile round trip about ancient lakes and desert geology., tag: Walk, loc: Playa Trail White Sands }
+      - { time: '11:15 AM–12:15 PM', title: Dune Life Nature Trail, desc: ~1-mile dune loop with animal tracks and soft-sand climbing., tag: Walk, loc: Dune Life Nature Trail }
+      - { time: '12:15–12:45 PM', title: Picnic lunch, desc: Eat in a designated area; bring water and sun protection., tag: Food, loc: Picnic lunch }
+      - { time: '12:45–1:30 PM', title: Dunes Drive, desc: Scenic white-sand overlooks; observe posted closures and parking restrictions., tag: Scenic, loc: Dunes Drive White Sands }
+      - { time: '1:30–3:00 PM', title: Sand sledding, desc: Use waxed plastic saucer sleds on safe slopes with clear runouts., tag: Highlight, loc: White Sands National Park }
+      - { time: '3:00–4:00 PM', title: Photos and park exit, desc: Optional late light photos; leave before road closure., tag: Optional, loc: Photos and park exit }
+      - { time: '4:00–6:00 PM', title: Drive to El Paso, desc: Dinner and hotel check-in., tag: Overnight, loc: Drive to El Paso }
+  - title: Guadalupe Mountains National Park
+    region: Christmas Day · Mountain trails · Historic ruins
+    subtitle: A quieter holiday in high-desert mountain country.
+    from: El Paso
+    to: Whites City
+    distance: ~145 mi + local
+    drive: ~3 hr
+    image: Guadalupe Mountains National Park El Capitan Texas
+    weather:
+      label: Guadalupe
+      place: Pine Springs / Guadalupe Mountains approx.
+      coords: [ 31.8946, -104.822 ]
+      tz: America/Denver
+      normals: { high: 54, low: 31 }
+    directions:
+      origin: El Paso
+      destination: Whites City
+      waypoints: [ Guadalupe Mountains National Park ]
+    route: [ El Paso, Guadalupe Mountains, Whites City ]
+    tip: 'Christmas Day: the Pine Springs Visitor Center is closed. Carry all food and water. Park trails may remain open subject to conditions.'
+    stops:
+      - { time: '8:00–10:00 AM', title: El Paso → Pine Springs, desc: 'Bring breakfast, picnic lunch, water and warm clothing.', tag: Drive, loc: El Paso → Pine Springs }
+      - { time: '10:00–10:30 AM', title: Pine Springs & mountain views, desc: Outdoor views of Guadalupe Peak and El Capitan; no visitor-center services., tag: Scenic, loc: Pine Springs Guadalupe Mountains }
+      - { time: '10:30–11:15 AM', title: Pinery Trail, desc: Easy paved ~0.75-mile round trip to historic stagecoach station ruins., tag: Highlight, loc: Pinery Trail Guadalupe Mountains }
+      - { time: '11:15–11:45 AM', title: Picnic lunch, desc: Holiday dining options are limited., tag: Food, loc: Picnic lunch }
+      - { time: '12:00–12:45 PM', title: Frijole Ranch + Manzanita Spring, desc: Short easy walk to spring-fed vegetation and ranch grounds., tag: Walk, loc: Frijole Ranch Guadalupe Mountains }
+      - { time: '12:45–2:30 PM', title: Smith Spring Loop, desc: Optional ~2.3-mile moderate hike to a spring-fed oasis., tag: Optional, loc: Smith Spring Trail }
+      - { time: '3:00–4:00 PM', title: McKittrick Canyon Nature Trail, desc: 'Optional ~0.9-mile loop if time, gate access and energy permit.', tag: Optional, loc: McKittrick Canyon Nature Trail }
+      - { time: '4:00–4:45 PM', title: Drive to Whites City, desc: Arrive and settle in before the cavern visit., tag: Overnight, loc: Drive to Whites City }
+  - title: Carlsbad Caverns & Vaughn
+    region: Underground wonder · Long transfer day
+    subtitle: Explore the Natural Entrance and the immense Big Room.
+    from: Whites City
+    to: Vaughn
+    distance: ~215 mi including cave approach
+    drive: ~3.5–4 hr after the cave
+    image: Carlsbad Caverns National Park Big Room cave
+    weather:
+      label: Vaughn
+      place: Vaughn area · approximate December normals
+      coords: [ 34.601, -105.208 ]
+      tz: America/Denver
+      normals: { high: 49, low: 31 }
+    directions:
+      origin: Whites City New Mexico
+      destination: Vaughn New Mexico
+      waypoints: [ Carlsbad Caverns National Park, Roswell New Mexico ]
+    route: [ Whites City, Carlsbad Caverns, Roswell, Vaughn ]
+    tip: 'Reserve a morning cave entry. Take US-285 north via Roswell toward Vaughn. Book lodging before travel: rooms and late-night dining are limited; refuel and eat in Roswell if needed. Winter nights can freeze.'
+    stops:
+      - { time: '8:15–9:30 AM', title: Whites City → Caverns check-in, desc: 'Drive up to the park, park, and collect/confirm timed-entry admission.', tag: Reservation, loc: Carlsbad Caverns Visitor Center }
+      - { time: '9:30–10:45 AM', title: Natural Entrance Trail, desc: 'Optional 1.25-mi steep descent, ~750 ft elevation loss.', tag: Optional, loc: Carlsbad Caverns Natural Entrance }
+      - { time: '10:45 AM–12:15 PM', title: The Big Room, desc: 'Must-see ~1.25-mi cave loop, dramatic formations and photography.', tag: Highlight, loc: Carlsbad Caverns Big Room }
+      - { time: '12:15–12:45 PM', title: Elevator return, desc: Return to surface and visit restrooms or gift shop., tag: Stop, loc: Elevator return }
+      - { time: '12:45–1:15 PM', title: Packed lunch, desc: Eat before the long road journey., tag: Food, loc: Packed lunch }
+      - { time: '1:15–3:15 PM', title: Drive north toward Roswell, desc: Follow the US-285 corridor north; fuel and road conditions can affect travel time., tag: Drive, loc: Roswell New Mexico }
+      - { time: '3:15–3:45 PM', title: Roswell · fuel and early meal, desc: 'Restrooms, fuel, and a convenient food stop before remote roads toward Vaughn.', tag: Food, loc: Roswell New Mexico }
+      - { time: '3:45–5:30 PM', title: Drive to Vaughn and check in, desc: Continue north on US-285. Confirm your hotel and late check-in before departure., tag: Overnight, loc: Vaughn New Mexico }
+  - title: Albuquerque & Gallup
+    region: Dinosaurs · Historic plazas · Pueblo culture
+    subtitle: A science-museum day with Southwestern architecture and food.
+    from: Vaughn
+    to: Gallup
+    distance: ~245 mi including Albuquerque
+    drive: ~3.5–4 hr total
+    image: Old Town Albuquerque New Mexico adobe church plaza
+    weather:
+      label: Albuquerque
+      place: Albuquerque
+      coords: [ 35.0844, -106.6504 ]
+      tz: America/Denver
+      normals: { high: 48, low: 27 }
+    directions:
+      origin: Vaughn New Mexico
+      destination: Gallup New Mexico
+      waypoints: [ Albuquerque New Mexico ]
+    route: [ Vaughn, Albuquerque, Gallup ]
+    tip: Leave Vaughn around 8:15 AM; Albuquerque is about 1.5–2 hours away. Confirm Vaughn lodging/food in advance and use the extra morning flexibility for the museum and Old Town.
+    stops:
+      - { time: '8:15–10:15 AM', title: Vaughn → Albuquerque, desc: Travel via US-285 / I-40 toward Albuquerque with room for a brief stop., tag: Drive, loc: Albuquerque New Mexico }
+      - { time: '10:30 AM–12:45 PM', title: Natural History & Science Museum, desc: 'Dinosaurs, fossils, volcanoes, geology and space exhibits.', tag: Highlight, loc: New Mexico Museum of Natural History and Science }
+      - { time: '12:45–2:15 PM', title: Old Town Albuquerque + lunch, desc: 'Historic plaza, adobe architecture, New Mexican food and galleries.', tag: Food, loc: Old Town Albuquerque }
+      - { time: '2:30–3:30 PM', title: Indian Pueblo Cultural Center, desc: 'Optional exhibits about Pueblo history, art and contemporary culture; confirm Sunday hours.', tag: Optional, loc: Indian Pueblo Cultural Center }
+      - { time: '3:30–5:45 PM', title: Drive to Gallup, desc: 'Dinner, check-in and pack lunch for Petrified Forest.', tag: Overnight, loc: Drive to Gallup }
+  - title: Petrified Forest National Park
+    region: Painted Desert · Fossils · Ancient Pueblo sites
+    subtitle: Colorful badlands, historic Route 66 and millions of years of geology.
+    from: Gallup
+    to: Winslow
+    distance: ~180 mi + park road
+    drive: ~3 hr
+    image: Petrified Forest National Park Blue Mesa trail Arizona
+    weather:
+      label: Petrified Forest
+      place: Winslow / high desert proxy
+      coords: [ 34.9099, -109.8068 ]
+      tz: America/Phoenix
+      normals: { high: 48, low: 21 }
+    directions:
+      origin: Gallup
+      destination: Winslow
+      waypoints: [ Painted Desert Inn Petrified Forest, Blue Mesa Petrified Forest, Holbrook Arizona ]
+    route: [ Gallup, Petrified Forest North, Petrified Forest South, Holbrook, Winslow ]
+    tip: Enter from north off I-40, work south, exit via US-180 and drive west to Winslow. Park hours are typically 8 AM–5 PM.
+    stops:
+      - { time: '6:45–8:30 AM', title: Gallup → North Entrance, desc: Arrive soon after the park opens; all times MST., tag: Drive, loc: Petrified Forest National Park North Entrance }
+      - { time: '8:30–9:15 AM', title: Painted Desert viewpoints, desc: 'Red, orange and violet badlands; scenic overlooks and photography.', tag: Highlight, loc: Painted Desert Petrified Forest }
+      - { time: '9:15–9:45 AM', title: Painted Desert Inn, desc: 'Pueblo Revival architecture, historic murals and panoramic vistas.', tag: Highlight, loc: Painted Desert Inn }
+      - { time: '10:00–10:20 AM', title: Historic Route 66 alignment, desc: Old Studebaker and historic highway alignment photo stop., tag: Scenic, loc: Route 66 Petrified Forest National Park }
+      - { time: '10:30–11:00 AM', title: Puerco Pueblo, desc: Short ~0.3-mi loop around ancestral Puebloan remains and rock art., tag: Walk, loc: Puerco Pueblo }
+      - { time: '11:05–11:25 AM', title: Newspaper Rock, desc: View petroglyphs from designated overlooks., tag: Stop, loc: Newspaper Rock Petrified Forest }
+      - { time: '11:45 AM–1:00 PM', title: Blue Mesa Trail, desc: 'Top highlight: 1-mile loop in banded blue, gray and violet badlands.', tag: Highlight, loc: Blue Mesa Petrified Forest }
+      - { time: '1:00–2:00 PM', title: Lunch + Crystal Forest, desc: Picnic plus ~0.75-mile trail among beautiful petrified wood., tag: Food, loc: Crystal Forest Trail }
+      - { time: '2:15–3:15 PM', title: Rainbow Forest Museum + Giant Logs, desc: 'Fossil exhibits, short ~0.4-mi loop and Old Faithful petrified log.', tag: Highlight, loc: Rainbow Forest Museum }
+      - { time: '3:15–4:00 PM', title: Long Logs · short section, desc: Optional partial out-and-back only; full loop will take longer., tag: Optional, loc: Long Logs Trail }
+      - { time: '4:00–5:45 PM', title: South exit → Holbrook → Winslow, desc: Take US-180 to I-40 west; check in before dinner., tag: Overnight, loc: South exit → Holbrook → Winslow }
+  - title: Meteor Crater, Route 66 & Mojave
+    region: Arizona impact crater · California desert crossing
+    subtitle: A giant impact crater and classic Route 66 diner before heading west.
+    from: Winslow
+    to: Mojave
+    distance: ~430 mi
+    drive: ~7–9 hr with stops
+    image: Meteor Crater Arizona Barringer impact crater
+    weather:
+      label: Mojave
+      place: Mojave area approx.
+      coords: [ 35.0525, -118.1739 ]
+      tz: America/Los_Angeles
+      normals: { high: 57, low: 35 }
+    directions:
+      origin: Winslow
+      destination: Mojave
+      waypoints: [ Meteor Crater Arizona, Kingman Arizona, Needles California ]
+    route: [ Winslow, Meteor Crater, Kingman, Needles, Barstow, Mojave ]
+    tip: California is one hour behind Arizona. Needles times shown in PST; plan for driving after sunset.
+    stops:
+      - { time: '7:30–8:15 AM MST', title: Winslow → Meteor Crater, desc: Short drive west to the crater area., tag: Drive, loc: Winslow → Meteor Crater }
+      - { time: '8:15–9:45 AM MST', title: Meteor Crater, desc: 'Discovery Center, observation areas and geology displays; verify opening times.', tag: Highlight, loc: Meteor Crater Arizona }
+      - { time: '9:45 AM–1:00 PM MST', title: Drive to Kingman, desc: A long I-40 leg through northern Arizona., tag: Drive, loc: Drive to Kingman }
+      - { time: '1:00–1:50 PM MST', title: Kingman · Route 66 lunch, desc: Classic diner lunch at Mr D’z if open; fuel and restrooms., tag: Food, loc: Mr D'z Route 66 Diner Kingman }
+      - { time: '~1:50–2:15 PM PST', title: Needles · stretch and refuel, desc: Gain one hour when entering California; time is approximate., tag: Break, loc: Needles California }
+      - { time: '2:15–6:15 PM PST', title: Continue to Mojave, desc: Drive via Barstow and north to Mojave; check in and rest., tag: Overnight, loc: Continue to Mojave }
+  - title: Mojave to San Jose
+    region: California · Homeward bound
+    subtitle: One last drive across the Central Valley and home.
+    from: Mojave
+    to: San Jose
+    distance: ~300–330 mi
+    drive: ~5–6 hr + stops
+    image: California Central Valley landscape road
+    weather:
+      label: San Jose
+      place: San Jose area approx.
+      coords: [ 37.3387, -121.8863 ]
+      tz: America/Los_Angeles
+      normals: { high: 59, low: 43 }
+    directions:
+      origin: Mojave
+      destination: San Jose
+      waypoints: [ Bakersfield California, Los Banos California ]
+    route: [ Mojave, Bakersfield, Santa Nella, San Jose ]
+    tip: Check CA-58, I-5, Pacheco Pass and Bay Area traffic in Caltrans QuickMap before leaving.
+    stops:
+      - { time: '8:00 AM', title: Depart Mojave, desc: 'Breakfast, checkout and a full tank.', tag: Drive, loc: Depart Mojave }
+      - { time: '10:00–10:30 AM', title: Central Valley break, desc: 'Coffee, restrooms and an easy stretch.', tag: Break, loc: Central Valley break }
+      - { time: '12:30–1:15 PM', title: Lunch stop, desc: Take a break along the selected route., tag: Food, loc: Lunch stop }
+      - { time: '3:30–4:30 PM', title: Arrive San Jose, desc: 'Time is traffic dependent, especially on the final approach.', tag: Overnight, loc: Arrive San Jose }

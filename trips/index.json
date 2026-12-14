@@ -1,0 +1,67 @@
+{
+  "generatedAt": "2026-12-14T00:02:30.144Z",
+  "trips": [
+    {
+      "id": "las-vegas",
+      "title": "Las Vegas & the Desert Southwest — A 6-Day Road Trip",
+      "summary": "From Death Valley’s salt flats to Valley of Fire’s red sandstone, historic Boulder City and the mighty Hoover Dam.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Visitors_on_the_salt_flats_of_Badwater_Basin%2C_Death_Valley_National_Park%2C_California.jpg/1280px-Visitors_on_the_salt_flats_of_Badwater_Basin%2C_Death_Valley_National_Park%2C_California.jpg",
+      "imageAlt": "Visitors walking on the Badwater Basin salt flats in Death Valley National Park",
+      "icon": "✳",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-24",
+      "days": 6,
+      "from": "San Jose",
+      "stats": [
+        {
+          "value": "6",
+          "label": "Days of exploring"
+        },
+        {
+          "value": "5",
+          "label": "Signature destinations"
+        },
+        {
+          "value": "3",
+          "label": "Nevada state parks / landmarks"
+        },
+        {
+          "value": "~1,425 mi",
+          "label": "Approximate route mileage"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "south-west",
+      "title": "Southwest, Slowly — A 12-Day Road Trip",
+      "summary": "Twelve days of desert roads, ancient forests, soaring rock formations, underground worlds and places worth slowing down for.",
+      "image": "https://www.nps.gov/whsa/planyourvisit/images/WHSA_dunefield.jpg?autorotate=false&maxwidth=1200",
+      "imageAlt": "American Southwest desert landscape",
+      "icon": "✳",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-30",
+      "days": 12,
+      "from": "San Jose",
+      "stats": [
+        {
+          "value": "12",
+          "label": "Days exploring"
+        },
+        {
+          "value": "11",
+          "label": "Overnight stops"
+        },
+        {
+          "value": "4",
+          "label": "States visited"
+        },
+        {
+          "value": "3,000+",
+          "label": "Approximate miles"
+        }
+      ],
+      "tags": []
+    }
+  ]
+}

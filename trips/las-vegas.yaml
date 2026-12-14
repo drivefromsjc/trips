@@ -1,0 +1,910 @@
+# yaml-language-server: $schema=../../trip.schema.yaml
+id: las-vegas
+title: Las Vegas & the Desert Southwest — A 6-Day Road Trip
+description: A six-day road trip from San Jose through the Central Valley, Ridgecrest,
+  Death Valley, Red Rock Canyon, Valley of Fire, Hoover Dam and back to San Jose.
+themeColor: "#171b24"
+startDate: '2026-12-19'
+brand:
+  name: Desert Southwest
+  icon: "✳"
+footer: Made for the journey
+hero:
+  eyebrow: A desert road trip
+  headline:
+    - Beyond
+    - "*the Las Vegas lights.*"
+  summary: From Death Valley’s salt flats to Valley of Fire’s red sandstone, historic
+    Boulder City and the mighty Hoover Dam.
+  cta: Explore the journey ↓
+  image:
+    url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Visitors_on_the_salt_flats_of_Badwater_Basin%2C_Death_Valley_National_Park%2C_California.jpg/1280px-Visitors_on_the_salt_flats_of_Badwater_Basin%2C_Death_Valley_National_Park%2C_California.jpg
+    alt: Visitors walking on the Badwater Basin salt flats in Death Valley National Park
+    credit: 'Photo: Christian David · CC BY-SA 4.0 · Wikimedia Commons'
+stats:
+  - value: '6'
+    label: Days of exploring
+  - value: '5'
+    label: Signature destinations
+  - value: '3'
+    label: Nevada state parks / landmarks
+  - value: "~1,425 mi"
+    label: Approximate route mileage
+sections:
+  route:
+    eyebrow: 01 / The big picture
+    title: From desert valleys to the Vegas skyline.
+    intro: Follow the route through Death Valley, Red Rock Canyon, Valley of Fire
+      and Hoover Dam. Tap the map markers to explore each stop.
+  itinerary:
+    eyebrow: 02 / Daily journal
+    title: A different landscape every day.
+    intro: Timed stops, scenic drives, walks and practical notes for each leg of the
+      journey.
+  essentials:
+    eyebrow: 03 / Before you go
+    title: Check conditions before setting out.
+    intro: Park access, trail closures, timed entry and tour schedules can change.
+      Confirm official updates close to each travel day.
+photos:
+  fallback: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Visitors_on_the_salt_flats_of_Badwater_Basin%2C_Death_Valley_National_Park%2C_California.jpg/1280px-Visitors_on_the_salt_flats_of_Badwater_Basin%2C_Death_Valley_National_Park%2C_California.jpg
+  fallbackCredit: 'Illustrative landscape · Christian David, CC BY-SA 4.0 · Wikimedia Commons'
+map:
+  center:
+    - -118
+    - 36.8
+  zoom: 6
+  style: https://tiles.openfreemap.org/styles/liberty
+  overview:
+    origin: San Jose, CA
+    destination: San Jose, CA
+    waypoints:
+      - Santa Nella, CA
+      - Bakersfield, CA
+      - Ridgecrest, CA
+      - Pahrump, NV
+      - Red Rock Canyon National Conservation Area, NV
+      - Valley of Fire State Park, NV
+      - Hoover Dam, NV
+      - Mojave, CA
+checklist:
+  - text: Check CA-152 / Pacheco Pass, I-5 and CA-58 conditions before leaving San Jose
+      ({date})
+    day: 1
+  - text: Check Death Valley road and flood-closure updates ({date})
+    day: 2
+  - text: Confirm Spring Mountain Ranch and Red Rock Canyon hours / timed entry ({date})
+    day: 3
+  - text: Check Valley of Fire entrance, trail and seasonal-closure alerts ({date})
+    day: 4
+  - text: Verify Hoover Dam tour availability and Railroad Museum train schedule ({date})
+    day: 5
+  - text: Download offline maps and carry drinking water for every park day
+  - text: Check CA-58, I-5, Pacheco Pass and Bay Area traffic in Caltrans QuickMap ({date})
+    day: 6
+links:
+  - label: Death Valley road conditions & alerts
+    url: https://www.nps.gov/deva/planyourvisit/conditions.htm
+  - label: Spring Mountain Ranch State Park
+    url: https://parks.nv.gov/parks/spring-mountain-ranch
+  - label: Red Rock Canyon timed entry
+    url: https://www.recreation.gov/timed-entry/10075177
+  - label: Red Rock Canyon conditions
+    url: https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon
+  - label: Valley of Fire State Park
+    url: https://parks.nv.gov/parks/valley-of-fire
+  - label: Hoover Dam visitor information
+    url: https://www.usbr.gov/lc/hooverdam/service/index.html
+  - label: Nevada State Railroad Museum Boulder City
+    url: https://www.boulderrailroadmuseum.org/hours-and-location/
+  - label: Nevada road conditions
+    url: https://www.nvroads.com/
+  - label: Caltrans QuickMap road conditions and traffic
+    url: https://quickmap.dot.ca.gov/
+notes:
+  - The planned start date is set to **December 19, 2026** as a working date based on
+    the companion Southwest example; change it in the trip date picker if your actual
+    departure differs.
+  - The supplied source itinerary contains four day entries. The Hoover Dam day’s stop
+    list had been accidentally dedented; it has been restored under that day so the
+    YAML parses correctly.
+  - Distances, drive times, operating hours and trail access are planning estimates,
+    not live guarantees. Recheck official park and attraction notices immediately before
+    travel.
+  - The return-day route calculation for Mojave → Bakersfield → Santa Nella → San Jose
+    returned approximately 493 mi and 8 hr 13 min of driving before breaks. This differs
+    substantially from the supplied ~300–330 mi / ~5–6 hr estimate; verify the intended
+    route and travel times before relying on the schedule. The listed 3:30–4:30 PM arrival
+    window is retained from the supplied plan, but may not be achievable on the calculated
+    route.
+  - The supplied return leg begins in Mojave, while the preceding itinerary day ends
+    in Las Vegas. The Las Vegas-to-Mojave transfer is not included in this day and should
+    be planned separately.
+  - The added San Jose → Santa Nella → Bakersfield → Ridgecrest leg was route-calculated
+    at approximately 350 mi and 6 hr of driving before breaks. The suggested stop schedule
+    therefore allows roughly 6.5–7 hr overall; traffic can extend it.
+places:
+  Ridgecrest:
+    coords:
+      - 35.6225
+      - -117.6709
+    kind: stop
+  Mesquite Flat Sand Dunes:
+    coords:
+      - 36.606
+      - -117.115
+    kind: stop
+  Furnace Creek Visitor Center:
+    coords:
+      - 36.461
+      - -116.866
+    kind: stop
+  Dantes View:
+    coords:
+      - 36.221
+      - -116.726
+    kind: stop
+  Zabriskie Point:
+    coords:
+      - 36.42
+      - -116.812
+    kind: stop
+  Golden Canyon:
+    coords:
+      - 36.42
+      - -116.846
+    kind: stop
+  Artists Palette:
+    coords:
+      - 36.363
+      - -116.801
+    kind: stop
+  Badwater Basin:
+    coords:
+      - 36.23
+      - -116.767
+    kind: stop
+  Pahrump:
+    coords:
+      - 36.2083
+      - -115.9839
+    kind: overnight
+  Spring Mountain Ranch State Park:
+    coords:
+      - 36.056
+      - -115.452
+    kind: stop
+  Red Rock Canyon Visitor Center:
+    coords:
+      - 36.135
+      - -115.427
+    kind: stop
+  Red Rock Canyon Scenic Loop:
+    coords:
+      - 36.135
+      - -115.427
+    kind: via
+  Nellis:
+    coords:
+      - 36.236
+      - -115.034
+    kind: overnight
+  Fire Cave / Windstone Arch:
+    coords:
+      - 36.438
+      - -114.522
+    kind: stop
+  Valley of Fire Visitor Center:
+    coords:
+      - 36.429
+      - -114.516
+    kind: stop
+  Atlatl Rock:
+    coords:
+      - 36.419
+      - -114.55
+    kind: stop
+  Beehives Formations:
+    coords:
+      - 36.43
+      - -114.545
+    kind: stop
+  Mouse's Tank:
+    coords:
+      - 36.448
+      - -114.524
+    kind: stop
+  Rainbow Vista:
+    coords:
+      - 36.446
+      - -114.532
+    kind: stop
+  Fire Canyon / Silica Dome:
+    coords:
+      - 36.445
+      - -114.535
+    kind: stop
+  Fire Wave:
+    coords:
+      - 36.485
+      - -114.528
+    kind: stop
+  White Domes:
+    coords:
+      - 36.485
+      - -114.532
+    kind: stop
+  Elephant Rock:
+    coords:
+      - 36.429
+      - -114.458
+    kind: stop
+  Las Vegas Skyline View:
+    coords:
+      - 36.147
+      - -115.156
+    kind: stop
+  Hoover Dam:
+    coords:
+      - 36.016
+      - -114.737
+    kind: stop
+  Mike O'Callaghan Pat Tillman Memorial Bridge:
+    coords:
+      - 36.012
+      - -114.746
+    kind: stop
+  Nevada State Railroad Museum Boulder City:
+    coords:
+      - 35.97
+      - -114.833
+    kind: stop
+  Las Vegas:
+    coords:
+      - 36.1699
+      - -115.1398
+    kind: overnight
+  Mojave:
+    coords:
+      - 35.0525
+      - -118.173
+    kind: stop
+  Bakersfield:
+    coords:
+      - 35.3733
+      - -119.0187
+    kind: stop
+  Santa Nella:
+    coords:
+      - 37.099
+      - -121.016
+    kind: via
+  San Jose:
+    coords:
+      - 37.3387
+      - -121.8863
+    kind: overnight
+days:
+  - title: San Jose to Ridgecrest
+    region: California · The journey begins
+    subtitle: Cross the Central Valley and continue south-east toward the Mojave Desert.
+    from: San Jose
+    to: Ridgecrest
+    distance: "~350 mi"
+    drive: "~6 hr driving; allow ~6.5–7 hr with breaks"
+    image: California Central Valley landscape road and Mojave Desert mountains
+    weather:
+      label: Ridgecrest
+      place: Ridgecrest area approx.
+      coords:
+        - 35.6225
+        - -117.6709
+      tz: America/Los_Angeles
+      normals:
+        high: 55
+        low: 31
+    directions:
+      origin: San Jose
+      destination: Ridgecrest
+      waypoints:
+        - Santa Nella California
+        - Bakersfield California
+    route:
+      - San Jose
+      - Santa Nella
+      - Bakersfield
+      - Ridgecrest
+    tip: Check CA-152 / Pacheco Pass, I-5, CA-58 and CA-14 conditions before leaving.
+      Fuel up in Bakersfield and carry water and snacks for the more remote final stretch
+      toward Ridgecrest.
+    stops:
+      - time: 12:00 PM
+        title: Depart San Jose
+        desc: Start after lunch; choose your freeway approach based on live traffic. Check
+          Pacheco Pass conditions before heading east.
+        tag: Drive
+        loc: San Jose California
+      - time: 1:20–1:45 PM
+        title: Santa Nella / Los Banos break
+        desc: Take a short break for coffee, fuel, restrooms and a quick stretch.
+        tag: Break
+        loc: Santa Nella California
+      - time: 1:45–4:00 PM
+        title: Continue to Bakersfield
+        desc: Follow the selected route toward Bakersfield. Allow extra time for Central
+          Valley traffic and road conditions.
+        tag: Drive
+        loc: Bakersfield California
+      - time: 4:00–4:30 PM
+        title: Bakersfield fuel and meal break
+        desc: Refuel, pick up food and supplies, and take a proper break before the final
+          desert-bound leg.
+        tag: Food
+        loc: Bakersfield California
+      - time: 4:30–6:30 PM
+        title: Continue to Ridgecrest
+        desc: Head east from Bakersfield toward Ridgecrest. The final leg is approximately
+          two hours by the calculated route; allow extra time for traffic and changing
+          conditions.
+        tag: Drive
+        loc: Ridgecrest California
+      - time: 6:30 PM onward
+        title: Arrive Ridgecrest and check in
+        desc: Check into your hotel, have dinner and rest ahead of the Death Valley drive
+          the following day.
+        tag: Overnight
+        loc: Ridgecrest California
+  - title: Death Valley National Park Scenic Drive
+    region: Mojave Desert · Badlands · Salt flats · Colorful mountains
+    subtitle: Explore Death Valley's iconic sand dunes, panoramic viewpoints, colorful
+      canyons and the lowest point in North America.
+    from: Ridgecrest
+    to: Pahrump
+    distance: "~250 mi"
+    drive: "~5.5–6 hr including scenic detours"
+    image: Death Valley National Park Mesquite Flat Sand Dunes Zabriskie Point Badwater
+      Basin
+    directions:
+      origin: Ridgecrest
+      destination: Pahrump
+      waypoints:
+        - Mesquite Flat Sand Dunes Death Valley
+        - Furnace Creek Visitor Center
+        - Dantes View Death Valley
+        - Zabriskie Point
+        - Golden Canyon Death Valley
+        - Artists Palette Death Valley
+        - Badwater Basin
+    route:
+      - Ridgecrest
+      - Mesquite Flat Sand Dunes
+      - Furnace Creek Visitor Center
+      - Dantes View
+      - Zabriskie Point
+      - Golden Canyon
+      - Artists Palette
+      - Badwater Basin
+      - Pahrump
+    tip: Start with a full tank of gas and carry plenty of water and packed lunch. Check
+      NPS road conditions before departure, as recent flooding has caused temporary
+      closures. Dante's View, Golden Canyon and Artist's Drive were reported closed
+      in the December 2026 update. Only visit these attractions if their access roads
+      have reopened. Keep the Pahrump arrival target flexible.
+    stops:
+      - time: 7:00 AM
+        title: Depart Ridgecrest
+        desc: Start early via CA-178 and Panamint Valley Road toward Death Valley. Enjoy
+          the desert and mountain scenery along the way.
+        tag: Drive
+        loc: Ridgecrest California
+      - time: 8:45–9:30 AM
+        title: Mesquite Flat Sand Dunes
+        desc: Explore the iconic sand dunes, walk across the rippled sand and capture
+          photographs with the surrounding mountains as a backdrop.
+        tag: Highlight
+        loc: Mesquite Flat Sand Dunes Death Valley
+      - time: 9:30–10:15 AM
+        title: Drive to Furnace Creek
+        desc: Continue along CA-190 toward Furnace Creek. Enjoy the scenic desert landscapes
+          along the drive.
+        tag: Drive
+        loc: Drive to Furnace Creek Death Valley
+      - time: 10:15–10:45 AM
+        title: Furnace Creek Visitor Center
+        desc: Visit the visitor center, see the famous Death Valley thermometer, refill
+          water bottles and check the latest park road conditions.
+        tag: Explore
+        loc: Furnace Creek Visitor Center
+      - time: 10:45 AM–12:00 PM
+        title: Dante's View
+        desc: If open, drive up to this spectacular elevated viewpoint overlooking Badwater
+          Basin and the Panamint Range. Allow time for photographs and the return drive.
+        tag: Scenic
+        loc: Dantes View Death Valley
+      - time: 12:00–12:30 PM
+        title: Zabriskie Point
+        desc: Enjoy panoramic views of Death Valley's colorful badlands and dramatic eroded
+          hills. A short uphill walk leads to the viewpoint.
+        tag: Highlight
+        loc: Zabriskie Point Death Valley
+      - time: 12:30–1:00 PM
+        title: Golden Canyon
+        desc: If access is open, explore the golden-colored canyon entrance. A short walk
+          offers beautiful views of the surrounding rock formations.
+        tag: Walk
+        loc: Golden Canyon Death Valley
+      - time: 1:00–1:45 PM
+        title: Artist's Palette
+        desc: If Artist's Drive is open, enjoy the scenic one-way drive through colorful
+          mineral formations. Stop at Artist's Palette for photographs. Have a packed
+          lunch if time permits.
+        tag: Scenic
+        loc: Artists Palette Death Valley
+      - time: 1:45–2:15 PM
+        title: Badwater Basin
+        desc: Visit the lowest point in North America, approximately 282 feet below sea
+          level. Walk onto the salt flats and enjoy the unique desert landscape, subject
+          to current access conditions.
+        tag: Highlight
+        loc: Badwater Basin Death Valley
+      - time: 2:15–4:30 PM
+        title: Drive to Pahrump
+        desc: Exit Death Valley toward Nevada and continue to Pahrump. Allow extra time
+          for temporary road restrictions and delays.
+        tag: Drive
+        loc: Drive to Pahrump Nevada
+      - time: 4:30–6:00 PM
+        title: Arrive in Pahrump
+        desc: Check into your hotel, relax and enjoy the evening after a full day exploring
+          Death Valley.
+        tag: Overnight
+        loc: Pahrump Nevada
+    weather:
+      label: Death Valley
+      place: Death Valley area
+      coords:
+        - 36.459
+        - -116.866
+      tz: America/Los_Angeles
+      normals:
+        high: 62
+        low: 39
+  - title: Spring Mountain Ranch & Red Rock Canyon
+    region: Nevada ranch history · Red sandstone mountains · Mojave Desert
+    subtitle: Explore a historic Nevada ranch, enjoy Red Rock Canyon's spectacular scenic
+      loop, and finish near Nellis Air Force Base.
+    from: Pahrump
+    to: Nellis
+    distance: "~85 mi"
+    drive: "~1 hr 55 min"
+    image: Red Rock Canyon Nevada red sandstone cliffs scenic loop mountains
+    directions:
+      origin: Pahrump
+      destination: Nellis Air Force Base Las Vegas
+      waypoints:
+        - Spring Mountain Ranch State Park
+        - Red Rock Canyon Visitor Center
+        - Red Rock Canyon Scenic Loop
+    route:
+      - Pahrump
+      - Spring Mountain Ranch State Park
+      - Red Rock Canyon Visitor Center
+      - Red Rock Canyon Scenic Loop
+      - Nellis
+    tip: Reserve a timed-entry slot for Red Rock Canyon if visiting between 8 AM and
+      5 PM from October through May. Spring Mountain Ranch has shorter winter hours,
+      closing at 4:30 PM from November through February. Nellis Air Force Base is a
+      restricted military installation, so plan to visit the surrounding area unless
+      you have authorized base access.
+    stops:
+      - time: 8:00 AM
+        title: Depart Pahrump
+        desc: Leave after breakfast and take SR-160 toward Blue Diamond and Spring Mountain
+          Ranch. Enjoy the mountain scenery along the way.
+        tag: Drive
+        loc: Pahrump Nevada
+      - time: 9:00–10:30 AM
+        title: Spring Mountain Ranch State Park
+        desc: Explore the historic working ranch, old ranch buildings, gardens and scenic
+          surroundings. Learn about the property's history and its former owners, including
+          Howard Hughes and Vera Krupp. Enjoy a short walk and take photographs of the
+          sandstone mountains.
+        tag: History
+        loc: Spring Mountain Ranch State Park Blue Diamond Nevada
+      - time: 10:30–10:50 AM
+        title: Drive to Red Rock Canyon
+        desc: Take the scenic SR-159 route toward Red Rock Canyon's main entrance.
+        tag: Drive
+        loc: Drive to Red Rock Canyon Nevada
+      - time: 10:50–11:15 AM
+        title: Red Rock Canyon Visitor Center
+        desc: Explore the exhibits, learn about the Mojave Desert ecosystem, visit the
+          gift shop and enjoy views of the surrounding red rocks.
+        tag: Explore
+        loc: Red Rock Canyon Visitor Center Las Vegas
+      - time: 11:15 AM–1:30 PM
+        title: Red Rock Canyon Scenic Loop
+        desc: Drive the 13-mile one-way scenic loop. Stop at designated pullouts to photograph
+          the spectacular red and cream sandstone formations. Consider Calico Hills, Sandstone
+          Quarry and High Point Overlook depending on available parking and time.
+        tag: Scenic
+        loc: Red Rock Canyon Scenic Drive Nevada
+      - time: 1:30–2:00 PM
+        title: Lunch and photography break
+        desc: Enjoy a packed lunch at a designated picnic area and take in the desert
+          and mountain scenery.
+        tag: Food
+        loc: Red Rock Canyon Picnic Area Nevada
+      - time: 2:00–2:45 PM
+        title: Drive to Nellis
+        desc: Exit Red Rock Canyon and travel toward the Nellis area. Allow additional
+          time for Las Vegas traffic.
+        tag: Drive
+        loc: Drive to Nellis Air Force Base Nevada
+      - time: 2:45–3:30 PM
+        title: Arrive at Nellis
+        desc: Arrive in the Nellis area. Base entry requires appropriate authorization
+          and security clearance; enjoy the surrounding area if you do not have base access.
+        tag: Destination
+        loc: Nellis Air Force Base Nevada
+    weather:
+      label: Red Rock Canyon
+      place: Red Rock Canyon area
+      coords:
+        - 36.135
+        - -115.427
+      tz: America/Los_Angeles
+      normals:
+        high: 57
+        low: 36
+  - title: Valley of Fire State Park & Las Vegas Skyline
+    region: Mojave Desert · Ancient petroglyphs · Red sandstone · Las Vegas skyline
+    subtitle: Discover Nevada's spectacular red-rock landscapes, ancient Native American
+      rock art, colorful sandstone formations and finish with panoramic views of Las
+      Vegas.
+    from: Nellis
+    to: Nellis
+    distance: "~160 mi"
+    drive: "~3 hr 45 min"
+    image: Valley of Fire State Park Fire Wave red sandstone formations Nevada
+    directions:
+      origin: Nellis Air Force Base
+      destination: Nellis Air Force Base
+      waypoints:
+        - Fire Cave Windstone Arch Valley of Fire
+        - Valley of Fire Visitor Center
+        - Atlatl Rock
+        - Mouse's Tank
+        - Rainbow Vista
+        - Fire Wave
+        - White Domes Loop
+        - Elephant Rock
+        - The STRAT Observation Deck
+    route:
+      - Nellis
+      - Fire Cave / Windstone Arch
+      - Valley of Fire Visitor Center
+      - Atlatl Rock
+      - Beehives Formations
+      - Mouse's Tank
+      - Rainbow Vista
+      - Fire Canyon / Silica Dome
+      - Fire Wave
+      - White Domes
+      - Elephant Rock
+      - Las Vegas Skyline View
+      - Nellis
+    tip: >-
+      Start early and carry plenty of water, snacks and lunch. Check the Nevada
+      State Parks alerts before departure: the Fire Wave and some other trails can close
+      seasonally or for resource protection. Do not rely on the reported Windstone Arch
+      feature; the Fire Cave sandstone alcove may still be viewable, but verify access
+      and current conditions. Confirm the park entrance fee and trail status on the
+      official park page.
+    stops:
+      - time: 7:00 AM
+        title: Depart Nellis
+        desc: Leave early and take I-15 North toward Valley of Fire. Allow approximately
+          50–60 minutes to reach the Fire Cave area.
+        tag: Drive
+        loc: Nellis Air Force Base Nevada
+      - time: 8:00–8:30 AM
+        title: Fire Cave / Windstone Arch
+        desc: Explore the unusual honeycombed red sandstone grotto and its naturally sculpted
+          rock formations. The small Windstone Arch has reportedly collapsed, but the
+          cave-like alcove is still an interesting photography stop.
+        tag: Highlight
+        loc: Fire Cave Windstone Arch Valley of Fire
+      - time: 8:30–9:00 AM
+        title: Drive to Valley of Fire Visitor Center
+        desc: Continue into the park and enjoy the dramatic red-rock scenery. The visitor
+          center opens at 9 AM.
+        tag: Drive
+        loc: Valley of Fire Visitor Center
+      - time: 9:00–9:25 AM
+        title: Valley of Fire Visitor Center
+        desc: Visit the exhibits covering the park's geology, ancient cultures, wildlife
+          and history. Pick up a park map, check trail conditions and use the restrooms.
+        tag: Explore
+        loc: Valley of Fire Visitor Center
+      - time: 9:30–10:00 AM
+        title: Atlatl Rock
+        desc: One of the park's best petroglyph locations. Climb the metal staircase to
+          see ancient Native American rock art, including symbols depicting the atlatl
+          spear-throwing tool. Do not touch the petroglyphs.
+        tag: History
+        loc: Atlatl Rock Valley of Fire
+      - time: 10:00–10:20 AM
+        title: Beehives Formations
+        desc: Explore unusual sandstone formations with distinctive honeycomb-like patterns
+          created by natural erosion. A quick photography stop with minimal walking.
+        tag: Scenic
+        loc: Beehives Formations Valley of Fire
+      - time: 10:20–10:40 AM
+        title: Seven Sisters
+        desc: See seven prominent red sandstone rock formations standing together in the
+          desert landscape. Great for photographs and a short rest.
+        tag: Scenic
+        loc: Seven Sisters Valley of Fire
+      - time: 10:45–11:25 AM
+        title: Mouse's Tank / Petroglyph Canyon
+        desc: Take the approximately 0.7-mile round-trip sandy trail through a beautiful
+          sandstone canyon. Look for ancient petroglyphs along the canyon walls and reach
+          the natural rock basin known as Mouse's Tank.
+        tag: Walk
+        loc: Mouse's Tank Valley of Fire
+      - time: 11:35 AM–12:15 PM
+        title: Rainbow Vista
+        desc: Enjoy one of the park's most colorful landscapes, with contrasting red,
+          pink, white and orange sandstone formations. Take the approximately 1-mile round-trip
+          trail for panoramic desert views.
+        tag: Highlight
+        loc: Rainbow Vista Valley of Fire
+      - time: 12:20–12:40 PM
+        title: Fire Canyon / Silica Dome Overlook
+        desc: Visit the overlook for spectacular views of colorful sandstone formations
+          and the contrasting pale Silica Dome. A particularly good stop for landscape
+          photography.
+        tag: Scenic
+        loc: Fire Canyon Silica Dome Overlook
+      - time: 12:40–1:10 PM
+        title: Lunch break
+        desc: Enjoy your packed lunch at a designated picnic area. Refill water bottles
+          and take a short break before the hikes.
+        tag: Food
+        loc: Valley of Fire Picnic Area
+      - time: 1:15–2:15 PM
+        title: Fire Wave
+        desc: One of Valley of Fire's signature attractions. Walk across beautifully striped
+          red, pink and white sandstone formations resembling a giant ocean wave. Allow
+          approximately one hour for the hike and photographs. The Fire Wave / Seven Wonders
+          route is approximately 1.8 miles.
+        tag: Must See
+        loc: Fire Wave Trailhead Valley of Fire
+      - time: 2:30–3:30 PM
+        title: White Domes Loop
+        desc: Explore contrasting white and orange sandstone formations, a beautiful narrow
+          slot canyon and remnants of an old movie set. The loop is approximately 1.1
+          miles and offers some of the park's most diverse scenery.
+        tag: Must See
+        loc: White Domes Loop Valley of Fire
+      - time: 3:45–4:15 PM
+        title: Elephant Rock
+        desc: Finish the park sightseeing with the famous sandstone formation resembling
+          an elephant. Take the short trail from the designated parking area for photographs.
+          The longer loop is approximately 1.2 miles if time permits.
+        tag: Highlight
+        loc: Elephant Rock Valley of Fire
+      - time: 4:15–5:30 PM
+        title: Drive to Las Vegas
+        desc: Exit the park and head toward the north end of the Las Vegas Strip. Allow
+          extra time for traffic.
+        tag: Drive
+        loc: Drive to The STRAT Las Vegas
+      - time: 5:30–6:45 PM
+        title: Las Vegas Skyline View – The STRAT
+        desc: Visit the 1,149-foot observation tower for panoramic views of the Las Vegas
+          Strip, downtown and surrounding valley. Enjoy the indoor and outdoor observation
+          decks and photograph the city as the lights begin to come on. Admission required.
+        tag: Highlight
+        loc: The STRAT Observation Deck Las Vegas
+      - time: 6:45–7:15 PM
+        title: Return to Nellis
+        desc: Drive back toward Nellis Air Force Base and finish Day 4. Allow additional
+          time for evening traffic.
+        tag: Overnight
+        loc: Nellis Air Force Base Nevada
+    weather:
+      label: Valley of Fire
+      place: Valley of Fire area
+      coords:
+        - 36.429
+        - -114.516
+      tz: America/Los_Angeles
+      normals:
+        high: 58
+        low: 35
+  - title: Hoover Dam & Boulder City Railroad Heritage
+    region: Colorado River · Engineering history · Railroad heritage · Las Vegas
+    subtitle: Discover one of America's greatest engineering achievements, explore the
+      historic railroad used during its construction, and finish in Las Vegas.
+    from: Nellis
+    to: Las Vegas
+    distance: "~86 mi"
+    drive: "~1 hr 50 min"
+    image: Hoover Dam Colorado River Black Canyon Nevada Arizona
+    directions:
+      origin: Nellis Air Force Base
+      destination: Las Vegas Nevada
+      waypoints:
+        - Hoover Dam Visitor Center
+        - Hoover Dam Bypass Bridge
+        - Nevada State Railroad Museum Boulder City
+    route:
+      - Nellis
+      - Hoover Dam
+      - Mike O'Callaghan Pat Tillman Memorial Bridge
+      - Nevada State Railroad Museum Boulder City
+      - Las Vegas
+    tip: Hoover Dam Visitor Center and tour availability can change; check the official
+      Bureau of Reclamation page before departure. Guided Dam Tour tickets are sold
+      on-site and may sell out. The Railroad Museum is generally open Thursday through
+      Monday; train rides run only on selected dates, so verify its operating calendar
+      before planning around a departure.
+    stops:
+      - time: 8:00 AM
+        title: Depart Nellis
+        desc: Leave Nellis and travel south toward Boulder City via I-11 / US-93. Allow
+          approximately 55 minutes to reach Hoover Dam, depending on traffic.
+        tag: Drive
+        loc: Nellis Air Force Base Nevada
+      - time: 9:00–11:15 AM
+        title: Hoover Dam
+        desc: >-
+          Explore the impressive concrete dam spanning the Colorado River. Walk across the top of the dam, admire the massive structure, see the Nevada-Arizona state line and enjoy views of Black Canyon and Lake Mead.
+          If interested, choose the Guided Power Plant Tour or the more comprehensive Guided Dam Tour. The Visitor Center also has exhibits explaining the dam's construction and operation.
+        tag: Must See
+        loc: Hoover Dam Boulder City Nevada
+      - time: 11:15–11:45 AM
+        title: Mike O'Callaghan–Pat Tillman Memorial Bridge
+        desc: Stop at the pedestrian viewpoint for a spectacular elevated view of Hoover
+          Dam, the Colorado River and Black Canyon. A great photography opportunity and
+          one of the best perspectives of the dam from above.
+        tag: Scenic
+        loc: Mike O'Callaghan Pat Tillman Memorial Bridge Plaza
+      - time: 11:45 AM–12:15 PM
+        title: Drive to Boulder City
+        desc: Return toward Boulder City and head to the Nevada State Railroad Museum.
+        tag: Drive
+        loc: Drive to Nevada State Railroad Museum Boulder City
+      - time: 12:15–1:45 PM
+        title: Nevada State Railroad Museum
+        desc: >-
+          Explore historic locomotives, railroad cars and outdoor railway exhibits. Learn about the railroad that transported construction materials and equipment for Hoover Dam during the 1930s.
+          If visiting on an operating weekend, consider the heritage train excursion. Published departures are 10 AM, 11:30 AM and 1 PM. Check availability and reserve or purchase tickets as required.
+        tag: History
+        loc: Nevada State Railroad Museum Boulder City
+      - time: 1:45–2:30 PM
+        title: Lunch in Boulder City
+        desc: Enjoy lunch in historic downtown Boulder City. Take a short walk around
+          the town and explore its historic atmosphere before heading toward Las Vegas.
+        tag: Food
+        loc: Historic Downtown Boulder City Nevada
+      - time: 2:30–3:30 PM
+        title: Drive to Las Vegas
+        desc: Travel north toward Las Vegas via US-93 / I-11 and I-15. Allow additional
+          time for traffic.
+        tag: Drive
+        loc: Drive to Las Vegas Nevada
+      - time: 3:30 PM onward
+        title: Arrive in Las Vegas
+        desc: Arrive in Las Vegas, check into your hotel and enjoy the rest of the day
+          exploring the city.
+        tag: Destination
+        loc: Las Vegas Nevada
+    weather:
+      label: Hoover Dam
+      place: Hoover Dam area
+      coords:
+        - 36.016
+        - -114.737
+      tz: America/Los_Angeles
+      normals:
+        high: 59
+        low: 38
+
+  - title: Las Vegas to San Jose
+    region: California · Homeward bound
+    subtitle: One last drive across the Central Valley and home.
+    from: Las Vegas
+    to: San Jose
+    distance: ~533 mi
+    drive: ~8 hr 30 min + stops
+    image: California Central Valley landscape road
+    weather:
+      label: San Jose
+      place: San Jose area approx.
+      coords:
+        - 37.3387
+        - -121.8863
+      tz: America/Los_Angeles
+      normals:
+        high: 59
+        low: 43
+    directions:
+      origin: Las Vegas Nevada
+      destination: San Jose California
+      waypoints:
+        - Bakersfield California
+        - Santa Nella California
+    route:
+      - Las Vegas
+      - Bakersfield
+      - Santa Nella
+      - San Jose
+    tip: >-
+      Check I-15, CA-58, I-5, Pacheco Pass and Bay Area traffic in
+      Caltrans QuickMap before leaving. Start with a full tank and
+      allow extra time for the long drive.
+    stops:
+      - time: 8:00 AM
+        title: Depart Las Vegas
+        desc: Breakfast, checkout and a full tank before heading toward California.
+        tag: Drive
+        loc: Depart Las Vegas
+
+      - time: 12:00–12:30 PM
+        title: Bakersfield break
+        desc: Coffee, fuel, restrooms and a quick stretch.
+        tag: Break
+        loc: Bakersfield California
+
+      - time: 2:30–3:15 PM
+        title: Lunch stop – Santa Nella
+        desc: Take a lunch break, use the restrooms and stretch before the final drive.
+        tag: Food
+        loc: Santa Nella California
+
+      - time: 5:30–6:30 PM
+        title: Arrive San Jose
+        desc: >-
+          Continue toward San Jose via I-5 and the selected Bay Area
+          approach. Arrival time is traffic dependent.
+        tag: Overnight
+        loc: Arrive San Jose
+route:
+  - San Jose
+  - Santa Nella
+  - Bakersfield
+  - Ridgecrest
+  - Mesquite Flat Sand Dunes
+  - Furnace Creek Visitor Center
+  - Dantes View
+  - Zabriskie Point
+  - Golden Canyon
+  - Artists Palette
+  - Badwater Basin
+  - Pahrump
+  - Spring Mountain Ranch State Park
+  - Red Rock Canyon Visitor Center
+  - Red Rock Canyon Scenic Loop
+  - Nellis
+  - Fire Cave / Windstone Arch
+  - Valley of Fire Visitor Center
+  - Atlatl Rock
+  - Beehives Formations
+  - Mouse's Tank
+  - Rainbow Vista
+  - Fire Canyon / Silica Dome
+  - Fire Wave
+  - White Domes
+  - Elephant Rock
+  - Las Vegas Skyline View
+  - Hoover Dam
+  - Mike O'Callaghan Pat Tillman Memorial Bridge
+  - Nevada State Railroad Museum Boulder City
+  - Las Vegas
+  - Mojave
+  - Bakersfield
+  - Santa Nella
+  - San Jose
